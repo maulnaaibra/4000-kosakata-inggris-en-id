@@ -1,0 +1,11 @@
+# file besar / hasil generate
+*.apkg
+*.apkg.*
+*.log
+*.tmp
+*.batches.jsonl
+__pycache__/
+*.pyc
+.env
+.DS_Store
+Thumbs.db

@@ -1,0 +1,3631 @@
+{
+ "absolutely": {
+  "sentenceId": "Tidak, sama sekali tidak!",
+  "ipa": "ˌæbsəˈluːtli",
+  "pos": "kata keterangan",
+  "senses": [
+   {
+    "meaning": "sama sekali",
+    "example": "I absolutely do not want to go there today.",
+    "exampleId": "Saya sama sekali tidak ingin pergi ke sana hari ini."
+   },
+   {
+    "meaning": "benar-benar",
+    "example": "The movie was absolutely amazing and we loved it.",
+    "exampleId": "Film itu benar-benar luar biasa dan kami menyukainya."
+   },
+   {
+    "meaning": "tentu saja",
+    "example": "Absolutely, you can borrow my book for the weekend.",
+    "exampleId": "Tentu saja, kamu boleh meminjam bukuku untuk akhir pekan."
+   }
+  ],
+  "explanation": "Kata 'absolutely' dipakai untuk menegaskan sesuatu dengan sangat kuat. Misalnya, kalau kamu bilang 'Absolutely not!', artinya kamu menolak sama sekali. Kata ini juga bisa berarti 'benar-benar' atau 'tentu saja'.",
+  "verbForms": null,
+  "nounForms": null,
+  "formsNote": null
+ },
+ "afraid": {
+  "sentenceId": "Apakah kamu takut? Apakah kamu takut mati?!?",
+  "ipa": "əˈfreɪd",
+  "pos": "kata sifat",
+  "senses": [
+   {
+    "meaning": "takut",
+    "example": "The little boy was afraid of the dark room.",
+    "exampleId": "Anak kecil itu takut pada kamar yang gelap."
+   },
+   {
+    "meaning": "khawatir",
+    "example": "She was afraid that she might miss the bus.",
+    "exampleId": "Dia khawatir mungkin ketinggalan bus."
+   },
+   {
+    "meaning": "takut untuk",
+    "example": "He was afraid to speak in front of the class.",
+    "exampleId": "Dia takut berbicara di depan kelas."
+   }
+  ],
+  "explanation": "Kata 'afraid' berarti merasa takut atau khawatir. Contohnya, kamu afraid saat melihat laba-laba besar. Orang juga bilang 'afraid' saat cemas sesuatu yang buruk akan terjadi.",
+  "verbForms": null,
+  "nounForms": null,
+  "formsNote": null
+ },
+ "air": {
+  "sentenceId": "bahkan udara bergerak, dan saat udara bergerak...",
+  "ipa": "eər",
+  "pos": "kata benda",
+  "senses": [
+   {
+    "meaning": "udara",
+    "example": "We need clean air to breathe every day.",
+    "exampleId": "Kita membutuhkan udara bersih untuk bernapas setiap hari."
+   },
+   {
+    "meaning": "udara di sekitar",
+    "example": "The bird flew high in the air above the trees.",
+    "exampleId": "Burung itu terbang tinggi di udara di atas pohon."
+   }
+  ],
+  "explanation": "Kata 'air' dalam bahasa Inggris berarti udara, yaitu campuran gas yang kita hirup. Misalnya, kita bilang 'fresh air' untuk udara segar di luar. 'Air' juga dipakai untuk ruang di sekitar kita, seperti burung yang terbang di udara.",
+  "verbForms": null,
+  "nounForms": {
+   "singular": "air",
+   "plural": "-"
+  },
+  "formsNote": "Kata benda ini tidak bisa dihitung, jadi tidak ditambah -s."
+ },
+ "answer": {
+  "sentenceId": "Jawab aku! Jawab aku, Anisphia Wynn Palettia!",
+  "ipa": "ˈænsər",
+  "pos": "kata kerja (kata benda)",
+  "senses": [
+   {
+    "meaning": "menjawab",
+    "example": "Please answer the phone when it rings.",
+    "exampleId": "Tolong jawab telepon saat berdering."
+   },
+   {
+    "meaning": "jawaban",
+    "example": "I do not know the answer to this question.",
+    "exampleId": "Saya tidak tahu jawaban untuk pertanyaan ini."
+   },
+   {
+    "meaning": "menanggapi",
+    "example": "He answered my question with a smile.",
+    "exampleId": "Dia menanggapi pertanyaan saya dengan senyum."
+   }
+  ],
+  "explanation": "Kata 'answer' bisa berarti menjawab, misalnya saat guru bertanya lalu kamu menjawab. Kata ini juga berarti jawaban, yaitu hal yang kamu ucapkan untuk menjawab pertanyaan. Jadi, 'answer' dipakai untuk pertanyaan, telepon, atau surat.",
+  "verbForms": {
+   "v1": "answer",
+   "v2": "answered",
+   "v3": "answered",
+   "ving": "answering",
+   "vs": "answers"
+  },
+  "nounForms": {
+   "singular": "answer",
+   "plural": "answers"
+  },
+  "formsNote": "Kata kerja beraturan: tambah -ed untuk lampau, jadi answered. Kata bendanya ditambah -s untuk banyak, jadi answers."
+ },
+ "baby": {
+  "sentenceId": "Ini bayi penguin yang lucu!",
+  "ipa": "ˈbeɪbi",
+  "pos": "kata benda",
+  "senses": [
+   {
+    "meaning": "bayi",
+    "example": "The baby is sleeping quietly in the crib.",
+    "exampleId": "Bayi itu tidur dengan tenang di tempat tidur bayi."
+   },
+   {
+    "meaning": "anak hewan",
+    "example": "The kangaroo baby stays in its mother's pouch.",
+    "exampleId": "Anak kanguru itu tinggal di kantong induknya."
+   }
+  ],
+  "explanation": "Kata 'baby' berarti bayi, yaitu anak yang masih sangat kecil. Kata ini juga dipakai untuk anak hewan, seperti baby penguin atau anak penguin. Misalnya, 'penguin baby' artinya bayi penguin yang lucu.",
+  "verbForms": null,
+  "nounForms": {
+   "singular": "baby",
+   "plural": "babies"
+  },
+  "formsNote": "Untuk banyak, huruf y diganti i lalu tambah -es: baby jadi babies."
+ },
+ "bed": {
+  "sentenceId": "Sekarang, ayo kita tidur.",
+  "ipa": "bed",
+  "pos": "kata benda",
+  "senses": [
+   {
+    "meaning": "tempat tidur",
+    "example": "I go to bed at nine every night.",
+    "exampleId": "Saya pergi tidur jam sembilan setiap malam."
+   },
+   {
+    "meaning": "dasar",
+    "example": "The river bed was covered with smooth stones.",
+    "exampleId": "Dasar sungai itu tertutup batu-batu halus."
+   }
+  ],
+  "explanation": "Kata 'bed' berarti tempat tidur, yaitu tempat kita berbaring saat tidur. Contohnya, 'go to bed' artinya pergi tidur. Kata ini juga bisa berarti dasar, seperti dasar sungai.",
+  "verbForms": null,
+  "nounForms": {
+   "singular": "bed",
+   "plural": "beds"
+  },
+  "formsNote": "Untuk banyak, tambah -s: bed jadi beds."
+ },
+ "blood": {
+  "sentenceId": "Darah. Youpi bisa melihat darah.",
+  "ipa": "blʌd",
+  "pos": "kata benda",
+  "senses": [
+   {
+    "meaning": "darah",
+    "example": "The blood from the small cut on his finger was red.",
+    "exampleId": "Darah dari luka kecil di jarinya berwarna merah."
+   },
+   {
+    "meaning": "hubungan darah/keturunan",
+    "example": "The two boys are related by blood because they are cousins.",
+    "exampleId": "Dua anak laki-laki itu punya hubungan darah karena mereka sepupu."
+   }
+  ],
+  "explanation": "Darah adalah cairan merah yang mengalir di dalam tubuh kita. Darah membawa oksigen dan makanan ke seluruh tubuh. Kalau kita terluka, darah bisa keluar dari luka itu.",
+  "verbForms": null,
+  "nounForms": {
+   "singular": "blood",
+   "plural": "-"
+  },
+  "formsNote": "Darah tidak bisa dihitung, jadi tidak pakai -s."
+ },
+ "boy": {
+  "sentenceId": "Anak laki-laki yang baik. Anak laki-laki yang baik perlu dipuji.",
+  "ipa": "bɔɪ",
+  "pos": "kata benda",
+  "senses": [
+   {
+    "meaning": "anak laki-laki",
+    "example": "The boy is playing football with his friends in the park.",
+    "exampleId": "Anak laki-laki itu sedang bermain sepak bola dengan temannya di taman."
+   },
+   {
+    "meaning": "laki-laki",
+    "example": "The tall boy helped the old woman carry her heavy bags.",
+    "exampleId": "Laki-laki tinggi itu membantu nenek tua membawa tasnya yang berat."
+   }
+  ],
+  "explanation": "Boy artinya anak laki-laki. Kita memakai kata ini untuk menyebut seorang anak yang berjenis kelamin laki-laki. Contohnya, 'good boy' berarti anak laki-laki yang baik.",
+  "verbForms": null,
+  "nounForms": {
+   "singular": "boy",
+   "plural": "boys"
+  },
+  "formsNote": "Untuk banyak, tambah -s: boy jadi boys."
+ },
+ "break": {
+  "sentenceId": "Bubar! Mundur! Bubarkan! Volg!",
+  "ipa": "breɪk",
+  "pos": "kata kerja (kata benda)",
+  "senses": [
+   {
+    "meaning": "membubarkan (perkelahian)",
+    "example": "The teacher told the boys to break up the fight quickly.",
+    "exampleId": "Guru itu menyuruh anak-anak laki-laki membubarkan perkelahian dengan cepat."
+   },
+   {
+    "meaning": "memecahkan/merusak",
+    "example": "Be careful not to break the glass when you wash it.",
+    "exampleId": "Hati-hati jangan memecahkan gelas itu saat kamu mencucinya."
+   },
+   {
+    "meaning": "istirahat",
+    "example": "Let's take a short break after we finish this lesson.",
+    "exampleId": "Ayo kita istirahat sebentar setelah menyelesaikan pelajaran ini."
+   }
+  ],
+  "explanation": "Break artinya memecahkan atau merusak sesuatu, misalnya gelas. Kata ini juga dipakai untuk membubarkan perkelahian. Contohnya, guru bilang 'break it up' supaya anak-anak berhenti berkelahi.",
+  "verbForms": {
+   "v1": "break",
+   "v2": "broke",
+   "v3": "broken",
+   "ving": "breaking",
+   "vs": "breaks"
+  },
+  "nounForms": {
+   "singular": "break",
+   "plural": "breaks"
+  },
+  "formsNote": "Kata kerja tidak beraturan: break jadi broke dan broken; untuk kata benda, tambah -s menjadi breaks."
+ },
+ "bring": {
+  "sentenceId": "Bawa mereka kembali! Bawa mereka kembali!",
+  "ipa": "brɪŋ",
+  "pos": "kata kerja",
+  "senses": [
+   {
+    "meaning": "membawa",
+    "example": "Please bring your book to school tomorrow morning.",
+    "exampleId": "Tolong bawa bukumu ke sekolah besok pagi."
+   },
+   {
+    "meaning": "mendatangkan/menyebabkan",
+    "example": "The rain brought cool air to the hot town.",
+    "exampleId": "Hujan mendatangkan udara sejuk ke kota yang panas itu."
+   }
+  ],
+  "explanation": "Bring artinya membawa sesuatu ke tempat lain. Kita memakai kata ini saat membawa barang atau orang dari satu tempat ke tempat lain. Contohnya, 'bring your book' berarti bawa bukumu.",
+  "verbForms": {
+   "v1": "bring",
+   "v2": "brought",
+   "v3": "brought",
+   "ving": "bringing",
+   "vs": "brings"
+  },
+  "nounForms": null,
+  "formsNote": "Kata kerja tidak beraturan: bring menjadi brought untuk waktu lampau, dan bringing untuk -ing."
+ },
+ "building": {
+  "sentenceId": "Itu gedung ini, gedung sekolah tua.",
+  "ipa": "ˈbɪldɪŋ",
+  "pos": "kata benda",
+  "senses": [
+   {
+    "meaning": "gedung/bangunan",
+    "example": "The old school building has many big windows and a red roof.",
+    "exampleId": "Gedung sekolah tua itu punya banyak jendela besar dan atap merah."
+   },
+   {
+    "meaning": "pembangunan",
+    "example": "The building of the new bridge took two years.",
+    "exampleId": "Pembangunan jembatan baru itu memakan waktu dua tahun."
+   }
+  ],
+  "explanation": "Building adalah gedung atau bangunan, seperti sekolah, rumah, atau toko. Kita memakai kata ini untuk menyebut tempat yang dibuat dari batu, kayu, atau beton. Contohnya, sekolahmu adalah sebuah building.",
+  "verbForms": null,
+  "nounForms": {
+   "singular": "building",
+   "plural": "buildings"
+  },
+  "formsNote": "Untuk banyak, tambah -s: building jadi buildings."
+ },
+ "business": {
+  "sentenceId": "Bisnis adalah bisnis.",
+  "ipa": "ˈbɪznəs",
+  "pos": "kata benda",
+  "senses": [
+   {
+    "meaning": "bisnis/usaha",
+    "example": "My uncle runs a small business selling fresh bread.",
+    "exampleId": "Pamanku menjalankan bisnis kecil yang menjual roti segar."
+   },
+   {
+    "meaning": "urusan",
+    "example": "What you do after school is your own business.",
+    "exampleId": "Apa yang kamu lakukan setelah sekolah adalah urusanmu sendiri."
+   },
+   {
+    "meaning": "perusahaan",
+    "example": "The family business has been open for twenty years.",
+    "exampleId": "Perusahaan keluarga itu sudah buka selama dua puluh tahun."
+   }
+  ],
+  "explanation": "Business artinya bisnis atau usaha. Ini adalah pekerjaan yang dilakukan untuk menjual barang atau jasa. Contohnya, toko roti milik pamanmu adalah sebuah business.",
+  "verbForms": null,
+  "nounForms": {
+   "singular": "business",
+   "plural": "businesses"
+  },
+  "formsNote": "Untuk banyak, tambah -es: business jadi businesses."
+ },
+ "car": {
+  "sentenceId": "Aku akan mendapat mobil lain. Mobil lain?",
+  "ipa": "kɑr",
+  "pos": "kata benda",
+  "senses": [
+   {
+    "meaning": "mobil; kendaraan",
+    "example": "My father drives a red car to work every morning.",
+    "exampleId": "Ayahku mengendarai mobil merah ke tempat kerja setiap pagi."
+   },
+   {
+    "meaning": "gerbong kereta api",
+    "example": "The last car of the train was quiet and almost empty.",
+    "exampleId": "Gerbong terakhir kereta itu sunyi dan hampir kosong."
+   }
+  ],
+  "explanation": "Mobil adalah kendaraan beroda empat yang membawa orang. Kita naik mobil untuk pergi ke sekolah, pasar, atau tempat lain. Contohnya, ayah mengantar kita naik mobil.",
+  "verbForms": null,
+  "nounForms": {
+   "singular": "car",
+   "plural": "cars"
+  },
+  "formsNote": "Untuk banyak, tambah -s: car jadi cars."
+ },
+ "care": {
+  "sentenceId": "Aku tidak peduli! Aku benar-benar tidak peduli!",
+  "ipa": "ker",
+  "pos": "kata kerja (kata benda)",
+  "senses": [
+   {
+    "meaning": "peduli; merasa penting",
+    "example": "I care about my friends and want them to be happy.",
+    "exampleId": "Aku peduli pada temanku dan ingin mereka bahagia."
+   },
+   {
+    "meaning": "perawatan; jagaan",
+    "example": "The baby needs special care from his mother every day.",
+    "exampleId": "Bayi itu membutuhkan perawatan khusus dari ibunya setiap hari."
+   },
+   {
+    "meaning": "rasa peduli; kepedulian",
+    "example": "She showed great care when she helped the lost kitten.",
+    "exampleId": "Dia menunjukkan kepedulian besar saat menolong anak kucing yang tersesat."
+   }
+  ],
+  "explanation": "Peduli artinya merasa penting tentang sesuatu atau seseorang. Kalau kita tidak peduli, kita tidak mau tahu atau tidak merasa khawatir. Contohnya, kita peduli pada teman yang sedang sedih.",
+  "verbForms": {
+   "v1": "care",
+   "v2": "cared",
+   "v3": "cared",
+   "ving": "caring",
+   "vs": "cares"
+  },
+  "nounForms": {
+   "singular": "care",
+   "plural": "-"
+  },
+  "formsNote": "Kata kerja beraturan: tambah -ed untuk kejadian lewat (cared), dan sebagai kata benda tidak dihitung jadi tidak pakai -s."
+ },
+ "careful": {
+  "sentenceId": "Aku harus berhati-hati, sangat berhati-hati!",
+  "ipa": "ˈkerfəl",
+  "pos": "kata sifat",
+  "senses": [
+   {
+    "meaning": "berhati-hati; waspada",
+    "example": "Be careful when you cross the busy street near school.",
+    "exampleId": "Berhati-hatilah saat menyeberang jalan ramai dekat sekolah."
+   },
+   {
+    "meaning": "teliti; cermat",
+    "example": "The careful student checked her answers before giving the paper to the teacher.",
+    "exampleId": "Siswa yang teliti memeriksa jawabannya sebelum menyerahkan kertas kepada guru."
+   }
+  ],
+  "explanation": "Berhati-hati artinya kita berpikir dan bertindak pelan-pelan supaya tidak salah atau celaka. Kita harus berhati-hati saat menyeberang jalan atau memegang barang pecah belah. Contohnya, lihat kiri dan kanan dulu sebelum menyeberang.",
+  "verbForms": null,
+  "nounForms": null,
+  "formsNote": null
+ },
+ "change": {
+  "sentenceId": "Ganti... Pergi ganti baju di kamarmu sendiri.",
+  "ipa": "tʃeɪndʒ",
+  "pos": "kata kerja (kata benda)",
+  "senses": [
+   {
+    "meaning": "mengganti pakaian; berganti",
+    "example": "Please change your wet clothes before you catch a cold.",
+    "exampleId": "Tolong ganti pakaian basahmu sebelum kamu masuk angin."
+   },
+   {
+    "meaning": "mengubah; membuat berbeda",
+    "example": "The teacher can change our seats if we talk too much.",
+    "exampleId": "Guru bisa mengubah tempat duduk kami jika kami terlalu banyak bicara."
+   },
+   {
+    "meaning": "perubahan; pergantian",
+    "example": "The weather change made everyone wear warm jackets today.",
+    "exampleId": "Perubahan cuaca membuat semua orang memakai jaket hangat hari ini."
+   }
+  ],
+  "explanation": "Mengganti artinya membuat sesuatu menjadi lain atau berbeda. Kita mengganti pakaian setelah mandi atau saat pakaian kotor. Contohnya, ganti baju di kamar sebelum makan malam.",
+  "verbForms": {
+   "v1": "change",
+   "v2": "changed",
+   "v3": "changed",
+   "ving": "changing",
+   "vs": "changes"
+  },
+  "nounForms": {
+   "singular": "change",
+   "plural": "changes"
+  },
+  "formsNote": "Kata kerja beraturan: tambah -ed untuk lampau (changed), dan kata benda banyak pakai -s (changes)."
+ },
+ "child": {
+  "sentenceId": "Seorang anak istimewa... anak yang terpilih.",
+  "ipa": "tʃaɪld",
+  "pos": "kata benda",
+  "senses": [
+   {
+    "meaning": "anak kecil",
+    "example": "Every child in the class received a small gift from the teacher.",
+    "exampleId": "Setiap anak di kelas menerima hadiah kecil dari guru."
+   },
+   {
+    "meaning": "anak; buah hati",
+    "example": "She is the only child in her family and lives with her parents.",
+    "exampleId": "Dia adalah anak tunggal di keluarganya dan tinggal bersama orang tuanya."
+   }
+  ],
+  "explanation": "Anak adalah orang yang masih kecil, belum dewasa. Kita semua pernah menjadi anak dan belajar dari orang tua atau guru. Contohnya, anak SD bermain di halaman sekolah.",
+  "verbForms": null,
+  "nounForms": {
+   "singular": "child",
+   "plural": "children"
+  },
+  "formsNote": "Untuk banyak, child berubah jadi children, bukan childs."
+ },
+ "choice": {
+  "sentenceId": "Pilihan? Pilihan apa yang akan kita buat?",
+  "ipa": "tʃɔɪs",
+  "pos": "kata benda",
+  "senses": [
+   {
+    "meaning": "pilihan; alternatif",
+    "example": "You have a choice between the red shirt and the blue one.",
+    "exampleId": "Kamu punya pilihan antara kemeja merah dan yang biru."
+   },
+   {
+    "meaning": "pilihan pertama",
+    "example": "The chocolate cake was my first choice at the birthday party.",
+    "exampleId": "Kue cokelat adalah pilihan pertamaku di pesta ulang tahun."
+   }
+  ],
+  "explanation": "Pilihan adalah sesuatu yang bisa kita ambil atau tentukan dari beberapa kemungkinan. Saat memilih, kita melihat mana yang paling bagus untuk kita. Contohnya, kita punya pilihan makan bakso atau nasi goreng.",
+  "verbForms": null,
+  "nounForms": {
+   "singular": "choice",
+   "plural": "choices"
+  },
+  "formsNote": "Untuk banyak, tambah -s: choice jadi choices."
+ },
+ "coffee": {
+  "sentenceId": "Kopi ini tidak terasa seperti kopi sungguhan.",
+  "ipa": "ˈkɒfi",
+  "pos": "kata benda",
+  "senses": [
+   {
+    "meaning": "minuman dari biji kopi",
+    "example": "I drink a cup of coffee every morning before school.",
+    "exampleId": "Aku minum secangkir kopi setiap pagi sebelum sekolah."
+   },
+   {
+    "meaning": "biji kopi",
+    "example": "The farmer dried the coffee beans in the sun.",
+    "exampleId": "Petani itu menjemur biji kopi di bawah matahari."
+   }
+  ],
+  "explanation": "Kopi adalah minuman berwarna cokelat gelap yang dibuat dari biji kopi. Orang biasanya meminumnya panas-panas di pagi hari. Anak-anak tidak perlu minum kopi, ya!",
+  "verbForms": null,
+  "nounForms": {
+   "singular": "coffee",
+   "plural": "-"
+  },
+  "formsNote": "Kopi tidak bisa dihitung satu-satu, jadi tidak ditambah -s."
+ },
+ "cold": {
+  "sentenceId": "Dingin! Ini kekuatan besar yang dingin!",
+  "ipa": "koʊld",
+  "pos": "kata sifat (kata benda)",
+  "senses": [
+   {
+    "meaning": "dingin, suhu rendah",
+    "example": "Wear a jacket because the water is very cold today.",
+    "exampleId": "Pakai jaket karena airnya sangat dingin hari ini."
+   },
+   {
+    "meaning": "pilek",
+    "example": "She stayed home because she had a bad cold.",
+    "exampleId": "Dia tinggal di rumah karena pilek parah."
+   },
+   {
+    "meaning": "acuh, tidak ramah",
+    "example": "He gave me a cold look and walked away.",
+    "exampleId": "Dia menatapku dengan dingin lalu pergi."
+   }
+  ],
+  "explanation": "Dingin artinya suhunya rendah, seperti es atau air gunung. Kalau kamu kedinginan, badanmu terasa tidak hangat. Kata cold juga bisa berarti pilek, misalnya 'I have a cold'.",
+  "verbForms": null,
+  "nounForms": {
+   "singular": "cold",
+   "plural": "colds"
+  },
+  "formsNote": "Sebagai kata sifat, cold tidak berubah. Sebagai kata benda, tambah -s untuk banyak: cold jadi colds."
+ },
+ "cool": {
+  "sentenceId": "Ini keren! Ini sangat keren!",
+  "ipa": "kuːl",
+  "pos": "kata sifat (kata kerja)",
+  "senses": [
+   {
+    "meaning": "keren, bagus sekali",
+    "example": "Your new bicycle is so cool, can I try it?",
+    "exampleId": "Sepeda barumu keren sekali, boleh aku coba?"
+   },
+   {
+    "meaning": "sejuk, tidak panas",
+    "example": "The room feels cool because the window is open.",
+    "exampleId": "Ruangan ini terasa sejuk karena jendelanya terbuka."
+   },
+   {
+    "meaning": "tenang, tidak panik",
+    "example": "Stay cool and don't worry about the test.",
+    "exampleId": "Tetap tenang dan jangan khawatir soal ujian."
+   }
+  ],
+  "explanation": "Keren artinya bagus sekali atau membuat orang kagum. Kata cool juga berarti sejuk, tidak panas dan tidak dingin. Contohnya, angin sore terasa cool di wajahmu.",
+  "verbForms": {
+   "v1": "cool",
+   "v2": "cooled",
+   "v3": "cooled",
+   "ving": "cooling",
+   "vs": "cools"
+  },
+  "nounForms": null,
+  "formsNote": "Sebagai kata sifat, cool tidak berubah. Sebagai kata kerja, tambah -ed untuk lampau: cool jadi cooled."
+ },
+ "court": {
+  "sentenceId": "Jadi para pemain inti datang ke lapangan.",
+  "ipa": "kɔːrt",
+  "pos": "kata benda",
+  "senses": [
+   {
+    "meaning": "lapangan olahraga",
+    "example": "The basketball players ran onto the court to start the game.",
+    "exampleId": "Para pemain bola basket berlari ke lapangan untuk memulai pertandingan."
+   },
+   {
+    "meaning": "pengadilan",
+    "example": "The judge listened carefully in the court before making a decision.",
+    "exampleId": "Hakim mendengarkan dengan saksama di pengadilan sebelum mengambil keputusan."
+   }
+  ],
+  "explanation": "Court adalah tempat untuk bermain olahraga, seperti lapangan bola basket atau tenis. Kata court juga berarti tempat hakim mengadili perkara. Jadi, artinya bisa lapangan atau pengadilan, tergantung kalimatnya.",
+  "verbForms": null,
+  "nounForms": {
+   "singular": "court",
+   "plural": "courts"
+  },
+  "formsNote": "Untuk banyak, tambah -s: court jadi courts."
+ },
+ "crazy": {
+  "sentenceId": "Ini gila. Ini gila, Haruo!",
+  "ipa": "ˈkreɪzi",
+  "pos": "kata sifat",
+  "senses": [
+   {
+    "meaning": "gila, tidak masuk akal",
+    "example": "That plan sounds crazy, but maybe it will actually work.",
+    "exampleId": "Rencana itu terdengar gila, tapi mungkin benar-benar berhasil."
+   },
+   {
+    "meaning": "sangat suka sekali",
+    "example": "My little brother is crazy about dinosaurs and knows all their names.",
+    "exampleId": "Adikku sangat suka dinosaurus dan tahu semua namanya."
+   }
+  ],
+  "explanation": "Crazy artinya aneh atau tidak masuk akal, seperti rencana yang terdengar sangat liar. Kata ini juga dipakai untuk sesuatu yang sangat keren atau membuat kita sangat suka. Contoh: 'This game is crazy fun!' artinya permainan ini seru sekali.",
+  "verbForms": null,
+  "nounForms": null,
+  "formsNote": null
+ },
+ "dance": {
+  "sentenceId": "Kita akan menari? Menari, katamu?",
+  "ipa": "dæns",
+  "pos": "kata kerja (kata benda)",
+  "senses": [
+   {
+    "meaning": "menari mengikuti musik",
+    "example": "We will dance together at the school party on Friday.",
+    "exampleId": "Kita akan menari bersama di pesta sekolah hari Jumat."
+   },
+   {
+    "meaning": "tarian",
+    "example": "The traditional dance was beautiful and the costumes were colorful.",
+    "exampleId": "Tarian tradisional itu indah dan kostumnya berwarna-warni."
+   }
+  ],
+  "explanation": "Menari artinya menggerakkan badan mengikuti musik. Orang menari saat pesta, pertunjukan, atau hanya untuk bersenang-senang. Kata dance juga bisa berarti tarian, yaitu gerakan tarinya itu sendiri.",
+  "verbForms": {
+   "v1": "dance",
+   "v2": "danced",
+   "v3": "danced",
+   "ving": "dancing",
+   "vs": "dances"
+  },
+  "nounForms": {
+   "singular": "dance",
+   "plural": "dances"
+  },
+  "formsNote": "Sebagai kata kerja, tambah -d untuk lampau: dance jadi danced. Sebagai kata benda, tambah -s untuk banyak: dance jadi dances."
+ },
+ "daughter": {
+  "sentenceId": "Anak perempuan saya. Kamu punya anak perempuan, Nobuo?",
+  "ipa": "ˈdɔːtər",
+  "pos": "kata benda",
+  "senses": [
+   {
+    "meaning": "anak perempuan",
+    "example": "My daughter likes to read books before she goes to bed.",
+    "exampleId": "Anak perempuan saya suka membaca buku sebelum tidur."
+   },
+   {
+    "meaning": "putri (anak raja)",
+    "example": "The king's daughter will marry the brave young prince.",
+    "exampleId": "Putri raja akan menikah dengan pangeran muda yang pemberani."
+   }
+  ],
+  "explanation": "Daughter artinya anak perempuan. Orang tua memakai kata ini untuk menyebut anak perempuannya sendiri. Contohnya, ibumu bisa bilang, 'Ini anak perempuan saya, namanya Sari.'",
+  "verbForms": null,
+  "nounForms": {
+   "singular": "daughter",
+   "plural": "daughters"
+  },
+  "formsNote": "Kata benda: untuk banyak, tambah -s, jadi daughter menjadi daughters."
+ },
+ "die": {
+  "sentenceId": "Mereka akan mati, dan mati, dan mati!",
+  "ipa": "daɪ",
+  "pos": "kata kerja",
+  "senses": [
+   {
+    "meaning": "mati (tidak hidup lagi)",
+    "example": "The old dog will die soon because it is very sick.",
+    "exampleId": "Anjing tua itu akan segera mati karena sakit parah."
+   },
+   {
+    "meaning": "mati (baterai, mesin)",
+    "example": "My phone will die if I forget to charge it.",
+    "exampleId": "Ponsel saya akan mati kalau saya lupa mengisi ulang baterainya."
+   },
+   {
+    "meaning": "padam (api, lampu)",
+    "example": "The fire will die if we pour water on it.",
+    "exampleId": "Api itu akan padam jika kita menyiramnya dengan air."
+   }
+  ],
+  "explanation": "Die artinya mati, yaitu berhenti hidup. Kata ini dipakai untuk makhluk hidup seperti manusia, hewan, atau tanaman. Contohnya, kalau ikan tidak diberi air, ikan itu bisa mati.",
+  "verbForms": {
+   "v1": "die",
+   "v2": "died",
+   "v3": "died",
+   "ving": "dying",
+   "vs": "dies"
+  },
+  "nounForms": null,
+  "formsNote": "Kata kerja: untuk kejadian yang sudah lewat, tambah -d jadi died. Bentuk -ing-nya menjadi dying."
+ },
+ "dream": {
+  "sentenceId": "Cita-cita seorang anak adalah impian orang tuanya!",
+  "ipa": "driːm",
+  "pos": "kata benda (kata kerja)",
+  "senses": [
+   {
+    "meaning": "cita-cita, impian",
+    "example": "Her dream is to become a doctor when she grows up.",
+    "exampleId": "Cita-citanya adalah menjadi dokter saat ia besar nanti."
+   },
+   {
+    "meaning": "mimpi saat tidur",
+    "example": "I had a strange dream about flying dogs last night.",
+    "exampleId": "Aku punya mimpi aneh tentang anjing terbang tadi malam."
+   },
+   {
+    "meaning": "bermimpi",
+    "example": "She dreams about becoming a famous singer one day.",
+    "exampleId": "Dia bermimpi menjadi penyanyi terkenal suatu hari nanti."
+   }
+  ],
+  "explanation": "Dream artinya impian atau cita-cita yang ingin dicapai. Kata ini juga berarti mimpi yang muncul saat kita tidur. Contohnya, kalau kamu ingin jadi pilot, itu namanya dream.",
+  "verbForms": {
+   "v1": "dream",
+   "v2": "dreamed",
+   "v3": "dreamed",
+   "ving": "dreaming",
+   "vs": "dreams"
+  },
+  "nounForms": {
+   "singular": "dream",
+   "plural": "dreams"
+  },
+  "formsNote": "Kata benda: tambah -s jadi dreams. Kata kerja: tambah -ed jadi dreamed untuk yang sudah lewat, dan -ing jadi dreaming."
+ },
+ "drive": {
+  "sentenceId": "Giring mereka, giring mereka, lalu bunuh mereka!!",
+  "ipa": "draɪv",
+  "pos": "kata kerja (kata benda)",
+  "senses": [
+   {
+    "meaning": "menggiring, mendorong maju",
+    "example": "The farmer will drive the sheep into the small field.",
+    "exampleId": "Petani itu akan menggiring domba-domba ke ladang kecil."
+   },
+   {
+    "meaning": "mengemudi",
+    "example": "My uncle can drive a car very carefully on busy roads.",
+    "exampleId": "Pamanku bisa mengemudi mobil dengan sangat hati-hati di jalan ramai."
+   },
+   {
+    "meaning": "perjalanan naik mobil",
+    "example": "We went for a long drive to the beach last Sunday.",
+    "exampleId": "Kami pergi berkendara jauh ke pantai Minggu lalu."
+   }
+  ],
+  "explanation": "Drive artinya mendorong atau menggiring sesuatu ke arah tertentu. Kata ini juga sering dipakai untuk mengendarai mobil. Contohnya, ayah mengemudikan mobil ke sekolah dengan hati-hati.",
+  "verbForms": {
+   "v1": "drive",
+   "v2": "drove",
+   "v3": "driven",
+   "ving": "driving",
+   "vs": "drives"
+  },
+  "nounForms": {
+   "singular": "drive",
+   "plural": "drives"
+  },
+  "formsNote": "Kata kerja tidak beraturan: drive jadi drove untuk lampau dan driven untuk bentuk ketiga. Kata benda: tambah -s jadi drives."
+ },
+ "earth": {
+  "sentenceId": "Teknik Tanah: Penjara Kubah Tanah!",
+  "ipa": "ɜːrθ",
+  "pos": "kata benda",
+  "senses": [
+   {
+    "meaning": "tanah",
+    "example": "The farmer plants seeds in the soft earth after the rain.",
+    "exampleId": "Petani menanam benih di tanah yang lembut setelah hujan."
+   },
+   {
+    "meaning": "Bumi (planet)",
+    "example": "Earth is the only planet where people, animals, and plants live.",
+    "exampleId": "Bumi adalah satu-satunya planet tempat manusia, hewan, dan tumbuhan hidup."
+   }
+  ],
+  "explanation": "Earth artinya tanah atau bumi tempat kita berpijak. Kata ini juga dipakai untuk menyebut planet kita. Contohnya, tanaman tumbuh di tanah yang subur.",
+  "verbForms": null,
+  "nounForms": {
+   "singular": "earth",
+   "plural": "-"
+  },
+  "formsNote": "Kata benda yang tidak bisa dihitung, jadi tidak ditambah -s."
+ },
+ "evening": {
+  "sentenceId": "Selamat malam, semuanya! Selamat malam.",
+  "ipa": "ˈiːvnɪŋ",
+  "pos": "kata benda",
+  "senses": [
+   {
+    "meaning": "waktu menjelang malam",
+    "example": "We usually eat dinner together in the evening at seven.",
+    "exampleId": "Kami biasanya makan malam bersama pada malam hari pukul tujuh."
+   },
+   {
+    "meaning": "malam (suasana)",
+    "example": "The evening sky was full of bright stars and a big moon.",
+    "exampleId": "Langit malam itu penuh bintang terang dan bulan yang besar."
+   }
+  ],
+  "explanation": "Evening artinya waktu menjelang malam, setelah sore hari. Orang memakai kata ini saat menyapa, misalnya 'Good evening' artinya 'Selamat malam'. Contohnya, waktu setelah matahari terbenam disebut evening.",
+  "verbForms": null,
+  "nounForms": {
+   "singular": "evening",
+   "plural": "evenings"
+  },
+  "formsNote": "Kata benda: untuk banyak, tambah -s, jadi evening menjadi evenings."
+ },
+ "excuse": {
+  "sentenceId": "Permisi... Permisi... Lantai dua.",
+  "ipa": "ɪkˈskjuːz",
+  "pos": "kata kerja (kata benda)",
+  "senses": [
+   {
+    "meaning": "permisi; minta maaf",
+    "example": "Excuse me, can you tell me where the station is?",
+    "exampleId": "Permisi, bisakah kamu memberi tahu di mana stasiunnya?"
+   },
+   {
+    "meaning": "alasan; pembenaran",
+    "example": "He made a silly excuse for not doing his homework.",
+    "exampleId": "Dia membuat alasan konyol karena tidak mengerjakan PR-nya."
+   },
+   {
+    "meaning": "memaafkan; mengampuni",
+    "example": "Please excuse me for arriving late to the party.",
+    "exampleId": "Tolong maafkan aku karena datang terlambat ke pesta."
+   }
+  ],
+  "explanation": "Kata 'excuse' sering dipakai saat kamu ingin minta perhatian atau minta maaf, seperti 'excuse me' artinya permisi. Kata ini juga bisa berarti alasan, misalnya alasan terlambat. Jadi 'excuse' dipakai saat minta izin, minta maaf, atau memberi alasan.",
+  "verbForms": {
+   "v1": "excuse",
+   "v2": "excused",
+   "v3": "excused",
+   "ving": "excusing",
+   "vs": "excuses"
+  },
+  "nounForms": {
+   "singular": "excuse",
+   "plural": "excuses"
+  },
+  "formsNote": "Kata kerja tambah -d jadi excused; kata benda untuk banyak tambah -s jadi excuses."
+ },
+ "explain": {
+  "sentenceId": "Benar, Saiki? Jelaskan pada dia. -Kamu saja yang menjelaskan.",
+  "ipa": "ɪkˈspleɪn",
+  "pos": "kata kerja",
+  "senses": [
+   {
+    "meaning": "menjelaskan; memberi tahu",
+    "example": "Can you explain how this game works to me?",
+    "exampleId": "Bisakah kamu menjelaskan cara permainan ini bekerja kepadaku?"
+   },
+   {
+    "meaning": "menerangkan; menguraikan",
+    "example": "The teacher explained the difficult lesson again very slowly.",
+    "exampleId": "Guru menjelaskan pelajaran sulit itu lagi dengan sangat lambat."
+   }
+  ],
+  "explanation": "Kata 'explain' artinya membuat sesuatu jadi jelas atau mudah dimengerti. Kamu memakai kata ini saat memberitahu teman cara bermain atau kenapa sesuatu terjadi. Contohnya, guru menjelaskan pelajaran supaya murid paham.",
+  "verbForms": {
+   "v1": "explain",
+   "v2": "explained",
+   "v3": "explained",
+   "ving": "explaining",
+   "vs": "explains"
+  },
+  "nounForms": null,
+  "formsNote": "Kata kerja beraturan: tambah -ed untuk kejadian yang sudah lewat, jadi explained."
+ },
+ "eye": {
+  "sentenceId": "Kita mungkin tidak sepandangan.",
+  "ipa": "aɪ",
+  "pos": "kata benda",
+  "senses": [
+   {
+    "meaning": "pandangan; kesepakatan (ungkapan)",
+    "example": "My brother and I do not see eye to eye on this game.",
+    "exampleId": "Aku dan kakakku tidak sepandangan tentang permainan ini."
+   },
+   {
+    "meaning": "mata (bagian tubuh)",
+    "example": "She has a small spot in her right eye.",
+    "exampleId": "Dia punya bintik kecil di mata kanannya."
+   },
+   {
+    "meaning": "mata jarum; lubang kecil",
+    "example": "The eye of the needle is too small for this thread.",
+    "exampleId": "Mata jarum itu terlalu kecil untuk benang ini."
+   }
+  ],
+  "explanation": "Kata 'eye' berarti mata, bagian tubuh untuk melihat. Kita juga memakai 'eye' dalam ungkapan 'see eye to eye' yang artinya setuju. Contohnya, dua teman setuju memilih permainan yang sama.",
+  "verbForms": null,
+  "nounForms": {
+   "singular": "eye",
+   "plural": "eyes"
+  },
+  "formsNote": "Untuk banyak, tambah -s: eye jadi eyes."
+ },
+ "fall": {
+  "sentenceId": "Aku akan jatuh, aku akan jatuh. Aku dalam bahaya.",
+  "ipa": "fɔːl",
+  "pos": "kata kerja (kata benda)",
+  "senses": [
+   {
+    "meaning": "jatuh; terjatuh",
+    "example": "Be careful, or you will fall from the chair.",
+    "exampleId": "Hati-hati, atau kamu akan jatuh dari kursi."
+   },
+   {
+    "meaning": "turun (harga, suhu)",
+    "example": "The temperature will fall quickly tonight after the sun sets.",
+    "exampleId": "Suhu akan turun cepat malam ini setelah matahari terbenam."
+   },
+   {
+    "meaning": "musim gugur",
+    "example": "The leaves turn brown and red in the fall.",
+    "exampleId": "Daun-daun berubah cokelat dan merah pada musim gugur."
+   }
+  ],
+  "explanation": "Kata 'fall' artinya jatuh, misalnya kamu jatuh dari sepeda. Kata ini juga berarti turun, seperti hujan atau harga yang turun. Selain itu, 'fall' bisa berarti musim gugur.",
+  "verbForms": {
+   "v1": "fall",
+   "v2": "fell",
+   "v3": "fallen",
+   "ving": "falling",
+   "vs": "falls"
+  },
+  "nounForms": {
+   "singular": "fall",
+   "plural": "falls"
+  },
+  "formsNote": "Kata kerja tidak beraturan: fall jadi fell dan fallen. Kata benda untuk banyak tambah -s jadi falls."
+ },
+ "fight": {
+  "sentenceId": "Terus berjuang! Terus berjuang! Terus berjuang! Ayo lawan!",
+  "ipa": "faɪt",
+  "pos": "kata kerja (kata benda)",
+  "senses": [
+   {
+    "meaning": "berjuang; bertarung",
+    "example": "The brave knight will fight the dragon to save the village.",
+    "exampleId": "Ksatria pemberani itu akan bertarung dengan naga untuk menyelamatkan desa."
+   },
+   {
+    "meaning": "perkelahian; pertarungan",
+    "example": "The fight between the two dogs made everyone run away.",
+    "exampleId": "Perkelahian antara dua anjing itu membuat semua orang lari."
+   }
+  ],
+  "explanation": "Kata 'fight' artinya bertarung atau berjuang untuk sesuatu. Kamu bisa memakai kata ini saat membela diri atau melawan rasa takut. Contohnya, 'fight on' berarti terus berjuang, jangan menyerah.",
+  "verbForms": {
+   "v1": "fight",
+   "v2": "fought",
+   "v3": "fought",
+   "ving": "fighting",
+   "vs": "fights"
+  },
+  "nounForms": {
+   "singular": "fight",
+   "plural": "fights"
+  },
+  "formsNote": "Kata kerja tidak beraturan: fight jadi fought. Kata benda untuk banyak tambah -s jadi fights."
+ },
+ "figure": {
+  "sentenceId": "Aku tidak bisa memecahkan ini.",
+  "ipa": "ˈfɪɡjər",
+  "pos": "kata kerja (kata benda)",
+  "senses": [
+   {
+    "meaning": "memahami; memecahkan (figure out)",
+    "example": "Can you figure out how to open this strange box?",
+    "exampleId": "Bisakah kamu mencari tahu cara membuka kotak aneh ini?"
+   },
+   {
+    "meaning": "angka; bentuk",
+    "example": "Write the figure twenty-five on the top of your paper.",
+    "exampleId": "Tulis angka dua puluh lima di bagian atas kertasmu."
+   },
+   {
+    "meaning": "tokoh; sosok penting",
+    "example": "My father is an important figure in our small town.",
+    "exampleId": "Ayahku adalah tokoh penting di kota kecil kami."
+   }
+  ],
+  "explanation": "Kata 'figure' sering dipakai dalam 'figure out' yang artinya mencari tahu atau memecahkan masalah. Misalnya, kamu mencari tahu cara membuka kotak. 'Figure' juga bisa berarti angka atau tokoh.",
+  "verbForms": {
+   "v1": "figure",
+   "v2": "figured",
+   "v3": "figured",
+   "ving": "figuring",
+   "vs": "figures"
+  },
+  "nounForms": {
+   "singular": "figure",
+   "plural": "figures"
+  },
+  "formsNote": "Kata kerja beraturan: tambah -d jadi figured. Kata benda untuk banyak tambah -s jadi figures."
+ },
+ "fine": {
+  "sentenceId": "Baik, baik. Aku mengerti, Bu!",
+  "ipa": "faɪn",
+  "pos": "kata sifat (kata seru, kata benda)",
+  "senses": [
+   {
+    "meaning": "baik; tidak apa-apa",
+    "example": "Don't worry, I am fine after a good rest.",
+    "exampleId": "Jangan khawatir, aku baik-baik saja setelah istirahat cukup."
+   },
+   {
+    "meaning": "bagus; bermutu tinggi",
+    "example": "This is a fine drawing of a cat.",
+    "exampleId": "Ini gambar kucing yang bagus sekali."
+   },
+   {
+    "meaning": "denda; uang hukuman",
+    "example": "He had to pay a fine for being late.",
+    "exampleId": "Dia harus membayar denda karena terlambat."
+   }
+  ],
+  "explanation": "Kata 'fine' sering dipakai untuk bilang 'baik' atau 'tidak apa-apa'. Misalnya saat ibu bertanya kabarmu, kamu jawab, 'Aku fine, Bu.' Kata ini juga bisa berarti bagus atau denda.",
+  "verbForms": null,
+  "nounForms": {
+   "singular": "fine",
+   "plural": "fines"
+  },
+  "formsNote": "Kata benda 'fine' jadi 'fines' kalau banyak."
+ },
+ "finish": {
+  "sentenceId": "Aku akan menyelesaikan ini sekarang juga. Selesaikan itu?!",
+  "ipa": "ˈfɪnɪʃ",
+  "pos": "kata kerja (kata benda)",
+  "senses": [
+   {
+    "meaning": "menyelesaikan; mengakhiri",
+    "example": "Please finish your homework before you play games.",
+    "exampleId": "Tolong selesaikan PR-mu sebelum bermain game."
+   },
+   {
+    "meaning": "habis; berakhir",
+    "example": "The race will finish at five o'clock today.",
+    "exampleId": "Balapan akan berakhir pukul lima hari ini."
+   },
+   {
+    "meaning": "akhir; bagian akhir",
+    "example": "The finish of the story made everyone smile.",
+    "exampleId": "Akhir cerita itu membuat semua orang tersenyum."
+   }
+  ],
+  "explanation": "Kata 'finish' artinya selesai atau menyelesaikan sesuatu. Kamu pakai kata ini saat tugasmu sudah habis dikerjakan, misalnya 'Aku sudah finish PR'. Bisa juga untuk bilang perlombaan berakhir.",
+  "verbForms": {
+   "v1": "finish",
+   "v2": "finished",
+   "v3": "finished",
+   "ving": "finishing",
+   "vs": "finishes"
+  },
+  "nounForms": {
+   "singular": "finish",
+   "plural": "finishes"
+  },
+  "formsNote": "Kata kerja beraturan: tambah -ed untuk yang sudah lewat (finished), dan sebagai benda tambah -es untuk banyak (finishes)."
+ },
+ "follow": {
+  "sentenceId": "Baiklah, ikuti aku! Ikuti aku, si hebat ini!",
+  "ipa": "ˈfɑːloʊ",
+  "pos": "kata kerja",
+  "senses": [
+   {
+    "meaning": "mengikuti; berjalan di belakang",
+    "example": "The little dog likes to follow me to school.",
+    "exampleId": "Anjing kecil itu suka mengikutiku ke sekolah."
+   },
+   {
+    "meaning": "mematuhi; menurut",
+    "example": "You must follow the rules when you cross the street.",
+    "exampleId": "Kamu harus mematuhi aturan saat menyeberang jalan."
+   },
+   {
+    "meaning": "mengerti; mengikuti alur",
+    "example": "I cannot follow the story because it is too fast.",
+    "exampleId": "Aku tidak bisa mengikuti ceritanya karena terlalu cepat."
+   }
+  ],
+  "explanation": "Kata 'follow' artinya berjalan atau bergerak di belakang orang lain. Misalnya, kamu follow temanmu saat berjalan ke kantin. Kata ini juga berarti menuruti aturan atau mengikuti cerita.",
+  "verbForms": {
+   "v1": "follow",
+   "v2": "followed",
+   "v3": "followed",
+   "ving": "following",
+   "vs": "follows"
+  },
+  "nounForms": null,
+  "formsNote": "Kata kerja beraturan: tambah -ed untuk kejadian yang sudah lewat, jadi followed."
+ },
+ "forget": {
+  "sentenceId": "Lupakan saja! Lupakan namaku sekarang juga!",
+  "ipa": "fərˈɡet",
+  "pos": "kata kerja",
+  "senses": [
+   {
+    "meaning": "melupakan; lupa",
+    "example": "Don't forget to bring your umbrella when it rains.",
+    "exampleId": "Jangan lupa membawa payung saat hujan."
+   },
+   {
+    "meaning": "tidak mengingat lagi",
+    "example": "I forget the name of that funny cartoon.",
+    "exampleId": "Aku lupa nama kartun lucu itu."
+   },
+   {
+    "meaning": "mengabaikan; tidak memikirkan",
+    "example": "Forget your worries and enjoy the sunny day.",
+    "exampleId": "Lupakan kekhawatiranmu dan nikmati hari yang cerah."
+   }
+  ],
+  "explanation": "Kata 'forget' artinya lupa atau melupakan. Misalnya, kamu forget membawa pensil ke sekolah. Kata ini juga dipakai saat kamu bilang 'sudahlah, lupakan saja'.",
+  "verbForms": {
+   "v1": "forget",
+   "v2": "forgot",
+   "v3": "forgotten",
+   "ving": "forgetting",
+   "vs": "forgets"
+  },
+  "nounForms": null,
+  "formsNote": "Kata kerja tidak beraturan: bentuk lampaunya forgot dan bentuk lampau sempurnanya forgotten."
+ },
+ "funny": {
+  "sentenceId": "Bukankah itu lucu? Itu lucu, kan?",
+  "ipa": "ˈfʌni",
+  "pos": "kata sifat",
+  "senses": [
+   {
+    "meaning": "lucu; menggelikan",
+    "example": "The clown made a funny face and everyone laughed.",
+    "exampleId": "Badut itu membuat wajah lucu dan semua orang tertawa."
+   },
+   {
+    "meaning": "aneh; janggal",
+    "example": "There is a funny smell coming from the kitchen.",
+    "exampleId": "Ada bau aneh yang datang dari dapur."
+   }
+  ],
+  "explanation": "Kata 'funny' dipakai untuk sesuatu yang membuat orang tertawa, seperti lelucon atau tingkah lucu. Contohnya, wajah lucu badut membuat semua orang ketawa. Kata ini juga bisa berarti aneh, misalnya bau yang aneh.",
+  "verbForms": null,
+  "nounForms": null,
+  "formsNote": null
+ },
+ "future": {
+  "sentenceId": "Di masa depan... Dalam waktu dekat,",
+  "ipa": "ˈfjuːtʃər",
+  "pos": "kata benda (kata sifat)",
+  "senses": [
+   {
+    "meaning": "masa depan",
+    "example": "I want to be a doctor in the future.",
+    "exampleId": "Aku ingin menjadi dokter di masa depan."
+   },
+   {
+    "meaning": "masa yang akan datang",
+    "example": "We must save some money for the future.",
+    "exampleId": "Kita harus menabung sedikit uang untuk masa depan."
+   },
+   {
+    "meaning": "rencana masa depan",
+    "example": "She talked about her future plans with her teacher.",
+    "exampleId": "Dia membicarakan rencana masa depannya dengan gurunya."
+   }
+  ],
+  "explanation": "Kata 'future' artinya masa depan, yaitu waktu yang belum terjadi. Misalnya, cita-citamu nanti adalah tentang future-mu. Orang juga bilang 'in the future' untuk hal yang akan datang.",
+  "verbForms": null,
+  "nounForms": {
+   "singular": "future",
+   "plural": "-"
+  },
+  "formsNote": "Kata benda 'future' biasanya tidak dihitung, jadi tidak pakai -s."
+ },
+ "girl": {
+  "sentenceId": "Papa! Anak perempuan? Apa dia benar-benar anak perempuan?",
+  "ipa": "ɡɜːrl",
+  "pos": "kata benda",
+  "senses": [
+   {
+    "meaning": "anak perempuan",
+    "example": "The little girl is playing with her doll in the garden.",
+    "exampleId": "Anak perempuan kecil itu sedang bermain boneka di taman."
+   },
+   {
+    "meaning": "gadis atau perempuan muda",
+    "example": "That girl in the blue dress is my older sister.",
+    "exampleId": "Gadis yang memakai gaun biru itu adalah kakak perempuanku."
+   }
+  ],
+  "explanation": "Girl artinya anak perempuan. Kata ini dipakai untuk menyebut anak perempuan. Contohnya, teman perempuanmu di sekolah bisa disebut girl.",
+  "verbForms": null,
+  "nounForms": {
+   "singular": "girl",
+   "plural": "girls"
+  },
+  "formsNote": "Untuk banyak, tambah -s: girl jadi girls."
+ },
+ "goodbye": {
+  "sentenceId": "Selamat tinggal. Terima kasih! Jangan bilang selamat tinggal!",
+  "ipa": "ɡʊdˈbaɪ",
+  "pos": "kata seru (kata benda)",
+  "senses": [
+   {
+    "meaning": "selamat tinggal saat berpisah",
+    "example": "She waved and said goodbye before getting on the bus.",
+    "exampleId": "Dia melambai dan berkata selamat tinggal sebelum naik bus."
+   },
+   {
+    "meaning": "ucapan perpisahan",
+    "example": "Their goodbye at the airport made everyone cry a little.",
+    "exampleId": "Ucapan perpisahan mereka di bandara membuat semua orang sedikit menangis."
+   }
+  ],
+  "explanation": "Goodbye artinya selamat tinggal. Kata ini dipakai saat kita mau pergi atau berpisah dari seseorang. Misalnya, kamu bilang goodbye kepada gurumu sebelum pulang sekolah.",
+  "verbForms": null,
+  "nounForms": {
+   "singular": "goodbye",
+   "plural": "goodbyes"
+  },
+  "formsNote": "Sebagai kata benda, untuk banyak tambah -s: goodbye jadi goodbyes."
+ },
+ "guess": {
+  "sentenceId": "Lain kali, kurasa! Tapi coba tebak!",
+  "ipa": "ɡes",
+  "pos": "kata kerja (kata benda)",
+  "senses": [
+   {
+    "meaning": "menebak atau menduga",
+    "example": "Can you guess how many candies are in this jar?",
+    "exampleId": "Bisakah kamu menebak berapa banyak permen di dalam toples ini?"
+   },
+   {
+    "meaning": "mengira atau berpendapat",
+    "example": "I guess we should go home now because it is very late.",
+    "exampleId": "Kurasa kita sebaiknya pulang sekarang karena sudah sangat malam."
+   },
+   {
+    "meaning": "tebakan atau dugaan",
+    "example": "My guess is that the answer is number five.",
+    "exampleId": "Tebakanku adalah jawabannya nomor lima."
+   }
+  ],
+  "explanation": "Guess artinya menebak atau menduga. Kita memakai kata ini saat mencoba mencari jawaban yang belum pasti. Misalnya, kamu menebak isi kotak hadiah sebelum membukanya.",
+  "verbForms": {
+   "v1": "guess",
+   "v2": "guessed",
+   "v3": "guessed",
+   "ving": "guessing",
+   "vs": "guesses"
+  },
+  "nounForms": {
+   "singular": "guess",
+   "plural": "guesses"
+  },
+  "formsNote": "Kata kerja beraturan: tambah -ed untuk yang sudah lewat. Untuk banyak, tambah -es: guess jadi guesses."
+ },
+ "gun": {
+  "sentenceId": "Ini Gun Gun Steady Runner, Senpai.",
+  "ipa": "ɡʌn",
+  "pos": "kata benda",
+  "senses": [
+   {
+    "meaning": "senjata api atau pistol",
+    "example": "The police officer kept his gun in a locked box.",
+    "exampleId": "Polisi itu menyimpan pistolnya di kotak yang terkunci."
+   },
+   {
+    "meaning": "alat penyemprot atau lem tembak",
+    "example": "Dad used a glue gun to fix my broken toy car.",
+    "exampleId": "Ayah memakai lem tembak untuk memperbaiki mobil mainanku yang rusak."
+   },
+   {
+    "meaning": "pistol mainan atau pistol air",
+    "example": "The children played with a water gun in the yard.",
+    "exampleId": "Anak-anak bermain pistol air di halaman."
+   }
+  ],
+  "explanation": "Gun artinya senjata api seperti pistol. Kata ini dipakai untuk menyebut alat yang bisa menembakkan peluru. Di permainan, anak-anak juga punya mainan yang mirip gun.",
+  "verbForms": null,
+  "nounForms": {
+   "singular": "gun",
+   "plural": "guns"
+  },
+  "formsNote": "Untuk banyak, tambah -s: gun jadi guns."
+ },
+ "happy": {
+  "sentenceId": "Aku senang asalkan dia senang.",
+  "ipa": "ˈhæpi",
+  "pos": "kata sifat",
+  "senses": [
+   {
+    "meaning": "senang atau bahagia",
+    "example": "I feel happy when my friends come to play at my house.",
+    "exampleId": "Aku merasa senang saat teman-temanku datang bermain ke rumahku."
+   },
+   {
+    "meaning": "gembira karena kabar baik",
+    "example": "The children were happy to hear that school was closed today.",
+    "exampleId": "Anak-anak gembira mendengar bahwa sekolah diliburkan hari ini."
+   },
+   {
+    "meaning": "senang membantu atau bersedia",
+    "example": "My aunt is always happy to help our neighbors.",
+    "exampleId": "Bibiku selalu senang membantu tetangga kami."
+   }
+  ],
+  "explanation": "Happy artinya senang atau bahagia. Kata ini dipakai saat hati kita merasa gembira. Misalnya, kamu happy saat mendapat hadiah dari orang tua.",
+  "verbForms": null,
+  "nounForms": null,
+  "formsNote": null
+ },
+ "hard": {
+  "sentenceId": "Kami bekerja keras, dan kami bermain dengan semangat.",
+  "ipa": "hɑːrd",
+  "pos": "kata keterangan (kata sifat)",
+  "senses": [
+   {
+    "meaning": "dengan giat atau keras",
+    "example": "The students worked hard to finish their project on time.",
+    "exampleId": "Para siswa bekerja keras untuk menyelesaikan proyek mereka tepat waktu."
+   },
+   {
+    "meaning": "sulit atau tidak mudah",
+    "example": "This math question is very hard for me to answer.",
+    "exampleId": "Soal matematika ini sangat sulit untuk kujawab."
+   },
+   {
+    "meaning": "keras atau tidak lembut",
+    "example": "The bread is too hard for my little brother to eat.",
+    "exampleId": "Roti itu terlalu keras untuk dimakan adikku."
+   }
+  ],
+  "explanation": "Hard artinya keras, sulit, atau dengan giat. Kata ini dipakai untuk hal yang tidak mudah, atau saat kita bekerja sungguh-sungguh. Misalnya, kamu belajar dengan giat supaya lulus ujian.",
+  "verbForms": null,
+  "nounForms": null,
+  "formsNote": null
+ },
+ "hate": {
+  "sentenceId": "Aku benci itu! Aku benci kamu, Kak!",
+  "ipa": "heɪt",
+  "pos": "kata kerja (kata benda)",
+  "senses": [
+   {
+    "meaning": "sangat tidak suka",
+    "example": "I hate cold soup, so I always warm it up first.",
+    "exampleId": "Aku sangat tidak suka sup dingin, jadi aku selalu menghangatkannya dulu."
+   },
+   {
+    "meaning": "kebencian",
+    "example": "His hate for the loud noise made him close the window.",
+    "exampleId": "Kebenciannya pada suara keras membuatnya menutup jendela."
+   },
+   {
+    "meaning": "tidak suka melakukan",
+    "example": "I hate to wake up early on cold Sunday mornings.",
+    "exampleId": "Aku tidak suka bangun pagi-pagi saat Minggu pagi yang dingin."
+   }
+  ],
+  "explanation": "Kata 'hate' artinya sangat tidak suka. Kamu pakai kata ini kalau ada sesuatu yang benar-benar bikin kamu kesal. Misalnya, kamu bilang 'I hate this loud music' karena musiknya terlalu berisik.",
+  "verbForms": {
+   "v1": "hate",
+   "v2": "hated",
+   "v3": "hated",
+   "ving": "hating",
+   "vs": "hates"
+  },
+  "nounForms": {
+   "singular": "hate",
+   "plural": "-"
+  },
+  "formsNote": "Kata kerja beraturan: tambah -d jadi hated. Sebagai kata benda biasanya tidak dihitung, jadi tidak pakai -s."
+ },
+ "hope": {
+  "sentenceId": "Ada harapan. Selalu ada harapan.",
+  "ipa": "hoʊp",
+  "pos": "kata benda (kata kerja)",
+  "senses": [
+   {
+    "meaning": "harapan",
+    "example": "There is still hope that the lost cat will come home.",
+    "exampleId": "Masih ada harapan bahwa kucing yang hilang akan pulang."
+   },
+   {
+    "meaning": "berharap",
+    "example": "I hope you feel better after taking your medicine today.",
+    "exampleId": "Aku berharap kamu merasa lebih baik setelah minum obat hari ini."
+   },
+   {
+    "meaning": "mengharapkan",
+    "example": "We hope for good weather on our school trip tomorrow.",
+    "exampleId": "Kami mengharapkan cuaca baik saat perjalanan sekolah besok."
+   }
+  ],
+  "explanation": "Kata 'hope' berarti harapan atau berharap. Kamu pakai kata ini saat menginginkan sesuatu yang baik terjadi nanti. Contohnya, kamu bilang 'I hope it does not rain' sebelum pergi sekolah.",
+  "verbForms": {
+   "v1": "hope",
+   "v2": "hoped",
+   "v3": "hoped",
+   "ving": "hoping",
+   "vs": "hopes"
+  },
+  "nounForms": {
+   "singular": "hope",
+   "plural": "hopes"
+  },
+  "formsNote": "Kata kerja beraturan: tambah -d jadi hoped. Untuk banyak, tambah -s: hope jadi hopes."
+ },
+ "hot": {
+  "sentenceId": "Panas, panas, panas! Lobak itu terlalu...",
+  "ipa": "hɑt",
+  "pos": "kata sifat",
+  "senses": [
+   {
+    "meaning": "panas",
+    "example": "The soup is too hot, so wait a minute before eating.",
+    "exampleId": "Sup itu terlalu panas, jadi tunggu sebentar sebelum makan."
+   },
+   {
+    "meaning": "pedas",
+    "example": "This chili sauce is very hot and makes my mouth burn.",
+    "exampleId": "Saus cabai ini sangat pedas dan membuat mulutku terbakar."
+   },
+   {
+    "meaning": "panas (cuaca)",
+    "example": "It is hot today, so we should drink a lot of water.",
+    "exampleId": "Hari ini panas, jadi kita harus minum banyak air."
+   }
+  ],
+  "explanation": "Kata 'hot' artinya panas. Kamu pakai kata ini untuk makanan yang panas, cuaca yang panas, atau rasa pedas. Misalnya, kamu menyentuh gelas panas lalu bilang 'This cup is hot!'",
+  "verbForms": null,
+  "nounForms": null,
+  "formsNote": "Kata sifat: untuk lebih panas, tambah -ter dan huruf t jadi dobel, jadi hotter."
+ },
+ "house": {
+  "sentenceId": "Rumah penuh dan rumah penuh...",
+  "ipa": "haʊs",
+  "pos": "kata benda (kata kerja)",
+  "senses": [
+   {
+    "meaning": "rumah",
+    "example": "Our house has a small garden and a blue roof.",
+    "exampleId": "Rumah kami punya taman kecil dan atap biru."
+   },
+   {
+    "meaning": "menampung",
+    "example": "The big hall can house two hundred people for the show.",
+    "exampleId": "Aula besar itu bisa menampung dua ratus orang untuk pertunjukan."
+   },
+   {
+    "meaning": "tempat tinggal hewan",
+    "example": "The zoo built a new house for the two young pandas.",
+    "exampleId": "Kebun binatang membangun rumah baru untuk dua panda muda."
+   }
+  ],
+  "explanation": "Kata 'house' berarti rumah, tempat tinggal. Kamu pakai kata ini untuk bangunan tempat orang tinggal. Contohnya, kamu bilang 'My house is near the school' saat menunjukkan rumahmu.",
+  "verbForms": {
+   "v1": "house",
+   "v2": "housed",
+   "v3": "housed",
+   "ving": "housing",
+   "vs": "houses"
+  },
+  "nounForms": {
+   "singular": "house",
+   "plural": "houses"
+  },
+  "formsNote": "Kata benda: tambah -s jadi houses; kata kerja beraturan: tambah -d jadi housed."
+ },
+ "human": {
+  "sentenceId": "Hidup manusia? Ah, hidup manusia, katamu?",
+  "ipa": "hjuːmən",
+  "pos": "kata benda (kata sifat)",
+  "senses": [
+   {
+    "meaning": "manusia",
+    "example": "Every human needs food, water, and sleep to live.",
+    "exampleId": "Setiap manusia butuh makanan, air, dan tidur untuk hidup."
+   },
+   {
+    "meaning": "manusiawi",
+    "example": "Being kind to others is a human thing to do.",
+    "exampleId": "Berbuat baik kepada orang lain adalah hal yang manusiawi."
+   }
+  ],
+  "explanation": "Kata 'human' artinya manusia. Kamu pakai kata ini untuk menyebut orang, bukan hewan atau robot. Contohnya, kamu bilang 'A human can speak' untuk membedakan manusia dari hewan.",
+  "verbForms": null,
+  "nounForms": {
+   "singular": "human",
+   "plural": "humans"
+  },
+  "formsNote": "Kata benda: tambah -s jadi humans. Sebagai kata sifat, bentuknya tidak berubah."
+ },
+ "husband": {
+  "sentenceId": "Aku baru saja bertemu suamiku,",
+  "ipa": "ˈhʌzbənd",
+  "pos": "kata benda",
+  "senses": [
+   {
+    "meaning": "suami",
+    "example": "My husband cooks breakfast for our family every Sunday morning.",
+    "exampleId": "Suamiku memasak sarapan untuk keluarga kami setiap Minggu pagi."
+   },
+   {
+    "meaning": "suami (pasangan laki-laki)",
+    "example": "The husband and wife walked to the market together.",
+    "exampleId": "Suami dan istri itu berjalan ke pasar bersama."
+   }
+  ],
+  "explanation": "Kata 'husband' artinya suami, yaitu laki-laki yang sudah menikah. Kamu pakai kata ini saat membicarakan pasangan laki-laki dari seorang istri. Contohnya, ibu bilang 'My husband is your father' kepada anaknya.",
+  "verbForms": null,
+  "nounForms": {
+   "singular": "husband",
+   "plural": "husbands"
+  },
+  "formsNote": "Kata benda: tambah -s jadi husbands."
+ },
+ "idea": {
+  "sentenceId": "T-Tidak tahu! Aku sama sekali tidak tahu!",
+  "ipa": "aɪˈdiːə",
+  "pos": "kata benda",
+  "senses": [
+   {
+    "meaning": "pengetahuan atau gambaran dalam pikiran",
+    "example": "I have no idea where my cat went.",
+    "exampleId": "Aku sama sekali tidak tahu ke mana kucingku pergi."
+   },
+   {
+    "meaning": "gagasan atau rencana",
+    "example": "That is a great idea for our class project.",
+    "exampleId": "Itu ide bagus untuk proyek kelas kami."
+   },
+   {
+    "meaning": "pendapat atau usulan",
+    "example": "Her idea about the game made everyone happy.",
+    "exampleId": "Idenya tentang permainan itu membuat semua orang senang."
+   }
+  ],
+  "explanation": "Idea adalah sesuatu yang muncul di pikiran, seperti rencana atau bayangan. Kalau kamu bilang 'no idea', artinya kamu tidak tahu sama sekali. Contohnya, kamu tidak tahu di mana sepatumu.",
+  "verbForms": null,
+  "nounForms": {
+   "singular": "idea",
+   "plural": "ideas"
+  },
+  "formsNote": "Untuk banyak, tambah -s: idea jadi ideas."
+ },
+ "king": {
+  "sentenceId": "Panggil aku Raja! Hidup Raja!",
+  "ipa": "kɪŋ",
+  "pos": "kata benda",
+  "senses": [
+   {
+    "meaning": "raja penguasa kerajaan",
+    "example": "The king lived in a big castle with his family.",
+    "exampleId": "Raja itu tinggal di istana besar bersama keluarganya."
+   },
+   {
+    "meaning": "orang terbaik di suatu bidang",
+    "example": "He is the king of chess in our school.",
+    "exampleId": "Dia adalah raja catur di sekolah kami."
+   }
+  ],
+  "explanation": "King adalah raja, orang yang memimpin sebuah kerajaan. Raja biasanya tinggal di istana dan memakai mahkota. Contohnya, dalam dongeng ada raja yang baik hati.",
+  "verbForms": null,
+  "nounForms": {
+   "singular": "king",
+   "plural": "kings"
+  },
+  "formsNote": "Untuk banyak, tambah -s: king jadi kings."
+ },
+ "kiss": {
+  "sentenceId": "Ciuman dariku?! Ciuman yang penuh cinta?!",
+  "ipa": "kɪs",
+  "pos": "kata benda (kata kerja)",
+  "senses": [
+   {
+    "meaning": "cium atau ciuman",
+    "example": "She gave her baby brother a gentle kiss on the cheek.",
+    "exampleId": "Dia memberikan ciuman lembut di pipi adik bayinya."
+   },
+   {
+    "meaning": "mencium dengan bibir",
+    "example": "My mother likes to kiss me good night before bed.",
+    "exampleId": "Ibuku suka menciumku selamat malam sebelum tidur."
+   }
+  ],
+  "explanation": "Kiss artinya ciuman atau mencium. Orang tua sering mencium anaknya untuk menunjukkan sayang. Contohnya, ibu mencium pipi anak sebelum tidur.",
+  "verbForms": {
+   "v1": "kiss",
+   "v2": "kissed",
+   "v3": "kissed",
+   "ving": "kissing",
+   "vs": "kisses"
+  },
+  "nounForms": {
+   "singular": "kiss",
+   "plural": "kisses"
+  },
+  "formsNote": "Sebagai kata benda, tambah -es untuk banyak menjadi kisses, dan sebagai kata kerja tambah -ed untuk yang sudah lewat menjadi kissed."
+ },
+ "lady": {
+  "sentenceId": "Nona Yoru, Nona Yami, apakah kalian aman?",
+  "ipa": "ˈleɪdi",
+  "pos": "kata benda",
+  "senses": [
+   {
+    "meaning": "nona atau wanita terhormat",
+    "example": "The kind lady helped the lost child find his mother.",
+    "exampleId": "Wanita baik itu membantu anak yang tersesat menemukan ibunya."
+   },
+   {
+    "meaning": "wanita dewasa",
+    "example": "A polite lady gave up her seat on the bus.",
+    "exampleId": "Seorang wanita sopan memberikan tempat duduknya di bus."
+   },
+   {
+    "meaning": "wanita muda",
+    "example": "The young lady smiled and thanked the shopkeeper.",
+    "exampleId": "Nona muda itu tersenyum dan berterima kasih kepada penjaga toko."
+   }
+  ],
+  "explanation": "Lady berarti wanita yang dihormati atau disapa dengan sopan. Kata ini juga bisa berarti wanita dewasa. Contohnya, kita menyapa wanita yang lebih tua dengan kata lady.",
+  "verbForms": null,
+  "nounForms": {
+   "singular": "lady",
+   "plural": "ladies"
+  },
+  "formsNote": "Untuk banyak, ubah -y jadi -ies: lady jadi ladies."
+ },
+ "land": {
+  "sentenceId": "Oh, itu daratan! Akhirnya daratan kering!",
+  "ipa": "lænd",
+  "pos": "kata benda (kata kerja)",
+  "senses": [
+   {
+    "meaning": "daratan atau tanah",
+    "example": "The sailors were happy to see land after many days at sea.",
+    "exampleId": "Para pelaut senang melihat daratan setelah berhari-hari di laut."
+   },
+   {
+    "meaning": "mendarat di tanah",
+    "example": "The plane will land at the airport in ten minutes.",
+    "exampleId": "Pesawat akan mendarat di bandara dalam sepuluh menit."
+   },
+   {
+    "meaning": "lahan atau daerah",
+    "example": "My uncle owns a large piece of land near the river.",
+    "exampleId": "Pamanku memiliki sebidang tanah luas di dekat sungai."
+   }
+  ],
+  "explanation": "Land berarti tanah atau daratan. Kata ini juga bisa berarti mendarat, misalnya pesawat turun ke tanah. Contohnya, kapal mencari daratan saat badai.",
+  "verbForms": {
+   "v1": "land",
+   "v2": "landed",
+   "v3": "landed",
+   "ving": "landing",
+   "vs": "lands"
+  },
+  "nounForms": {
+   "singular": "land",
+   "plural": "lands"
+  },
+  "formsNote": "Sebagai kata benda bentuk banyaknya lands, dan sebagai kata kerja tambah -ed untuk yang sudah lewat menjadi landed."
+ },
+ "late": {
+  "sentenceId": "Kamu memang datang terlambat. Kita tidak terlambat!",
+  "ipa": "leɪt",
+  "pos": "kata sifat (kata keterangan)",
+  "senses": [
+   {
+    "meaning": "terlambat atau tidak tepat waktu",
+    "example": "I was late for school because my bike had a flat tire.",
+    "exampleId": "Aku terlambat ke sekolah karena ban sepedaku kempes."
+   },
+   {
+    "meaning": "datang terlambat",
+    "example": "She arrived late to the party and missed the cake.",
+    "exampleId": "Dia datang terlambat ke pesta dan melewatkan kuenya."
+   },
+   {
+    "meaning": "menjelang akhir waktu",
+    "example": "We had a late dinner after watching the football match.",
+    "exampleId": "Kami makan malam terlambat setelah menonton pertandingan sepak bola."
+   }
+  ],
+  "explanation": "Late berarti terlambat atau tidak tepat waktu. Kamu bisa bilang late saat datang ke sekolah setelah bel berbunyi. Contohnya, bangun kesiangan membuatmu terlambat.",
+  "verbForms": null,
+  "nounForms": null,
+  "formsNote": null
+ },
+ "learn": {
+  "sentenceId": "Belajarlah tentang orang lain, dan belajarlah tentang dirimu sendiri juga.",
+  "ipa": "lɜːrn",
+  "pos": "kata kerja",
+  "senses": [
+   {
+    "meaning": "belajar atau mempelajari sesuatu",
+    "example": "Children learn new words every day at school.",
+    "exampleId": "Anak-anak belajar kata-kata baru setiap hari di sekolah."
+   },
+   {
+    "meaning": "mengetahui atau mendengar informasi",
+    "example": "I learned that my friend is moving to another city.",
+    "exampleId": "Aku mengetahui bahwa temanku akan pindah ke kota lain."
+   }
+  ],
+  "explanation": "Kata learn artinya belajar. Kamu memakai kata ini saat mendapatkan hal baru atau kemampuan baru, misalnya belajar membaca atau naik sepeda. Semakin sering berlatih, semakin banyak yang kamu pelajari.",
+  "verbForms": {
+   "v1": "learn",
+   "v2": "learned",
+   "v3": "learned",
+   "ving": "learning",
+   "vs": "learns"
+  },
+  "nounForms": null,
+  "formsNote": "Kata kerja beraturan: learn menjadi learned untuk yang sudah lewat, learning untuk yang sedang berlangsung, dan learns untuk he/she/it."
+ },
+ "live": {
+  "sentenceId": "Aku akan hidup... untuk hidup dan...",
+  "ipa": "lɪv",
+  "pos": "kata kerja",
+  "senses": [
+   {
+    "meaning": "hidup atau bernyawa",
+    "example": "Many plants live in the forest and need water.",
+    "exampleId": "Banyak tanaman hidup di hutan dan membutuhkan air."
+   },
+   {
+    "meaning": "tinggal di suatu tempat",
+    "example": "My grandparents live in a small house near the beach.",
+    "exampleId": "Kakek dan nenekku tinggal di rumah kecil dekat pantai."
+   }
+  ],
+  "explanation": "Kata live artinya hidup atau tinggal. Kamu memakai kata ini untuk mengatakan bahwa seseorang atau hewan hidup, atau tinggal di suatu tempat. Contohnya, ikan hidup di air dan keluargamu tinggal di rumah.",
+  "verbForms": {
+   "v1": "live",
+   "v2": "lived",
+   "v3": "lived",
+   "ving": "living",
+   "vs": "lives"
+  },
+  "nounForms": null,
+  "formsNote": "Kata kerja beraturan: live menjadi lived untuk yang sudah lewat, living untuk yang sedang berlangsung, dan lives untuk he/she/it."
+ },
+ "lot": {
+  "sentenceId": "Makan banyak dan tumbuh besar.",
+  "ipa": "lɑːt",
+  "pos": "kata benda (kata keterangan)",
+  "senses": [
+   {
+    "meaning": "banyak; jumlah besar",
+    "example": "She eats a lot of vegetables because they are healthy.",
+    "exampleId": "Dia makan banyak sayur karena sayur itu sehat."
+   },
+   {
+    "meaning": "sebidang tanah",
+    "example": "The empty lot next to the school is used for games.",
+    "exampleId": "Tanah kosong di sebelah sekolah dipakai untuk bermain."
+   }
+  ],
+  "explanation": "Kata lot sering dipakai dalam a lot yang artinya banyak. Kamu bisa mengatakan a lot of books untuk buku yang banyak. Kata ini juga bisa berarti sebidang tanah kosong.",
+  "verbForms": null,
+  "nounForms": {
+   "singular": "lot",
+   "plural": "lots"
+  },
+  "formsNote": "Untuk banyak, tambah -s: lot menjadi lots, dan a lot artinya banyak."
+ },
+ "luck": {
+  "sentenceId": "Semoga beruntung, kalau begitu. Bukan berarti keberuntungan akan membantu.",
+  "ipa": "lʌk",
+  "pos": "kata benda",
+  "senses": [
+   {
+    "meaning": "keberuntungan yang baik",
+    "example": "Good luck on your test today, and do your best.",
+    "exampleId": "Semoga beruntung dalam ulanganmu hari ini, dan lakukan yang terbaik."
+   },
+   {
+    "meaning": "nasib atau kesempatan",
+    "example": "It was just luck that we found the lost key.",
+    "exampleId": "Itu hanya keberuntungan bahwa kami menemukan kunci yang hilang."
+   }
+  ],
+  "explanation": "Kata luck artinya keberuntungan. Kamu memakai kata ini saat sesuatu yang baik terjadi bukan karena rencana, misalnya menemukan uang di jalan. Orang juga bilang good luck untuk mendoakan semoga berhasil.",
+  "verbForms": null,
+  "nounForms": {
+   "singular": "luck",
+   "plural": "-"
+  },
+  "formsNote": "Kata benda ini tidak bisa dihitung, jadi tidak pakai -s: tetap luck."
+ },
+ "lucky": {
+  "sentenceId": "Beruntungnya kamu. Kamu sangat beruntung, Kureno.",
+  "ipa": "ˈlʌki",
+  "pos": "kata sifat",
+  "senses": [
+   {
+    "meaning": "beruntung; mujur",
+    "example": "You are lucky to have such a kind friend.",
+    "exampleId": "Kamu beruntung punya teman yang sangat baik."
+   },
+   {
+    "meaning": "membawa keberuntungan",
+    "example": "The lucky coin brought him good results in the game.",
+    "exampleId": "Koin keberuntungan itu membawa hasil bagus dalam permainan."
+   }
+  ],
+  "explanation": "Kata lucky artinya beruntung. Kamu memakai kata ini untuk orang yang mendapat hal baik, misalnya menang hadiah. Contohnya, kamu lucky karena mendapat teman yang baik.",
+  "verbForms": null,
+  "nounForms": null,
+  "formsNote": null
+ },
+ "marry": {
+  "sentenceId": "Aku harus menikah dengan seorang manusia.",
+  "ipa": "ˈmæri",
+  "pos": "kata kerja",
+  "senses": [
+   {
+    "meaning": "menikah dengan seseorang",
+    "example": "She plans to marry her best friend next spring.",
+    "exampleId": "Dia berencana menikah dengan sahabatnya musim semi depan."
+   },
+   {
+    "meaning": "menikahkan pasangan",
+    "example": "The priest will marry the couple in the old church.",
+    "exampleId": "Pendeta itu akan menikahkan pasangan tersebut di gereja tua."
+   }
+  ],
+  "explanation": "Kata marry artinya menikah. Kamu memakai kata ini saat dua orang resmi menjadi suami dan istri. Contohnya, seseorang mengatakan I want to marry you kepada orang yang dicintainya.",
+  "verbForms": {
+   "v1": "marry",
+   "v2": "married",
+   "v3": "married",
+   "ving": "marrying",
+   "vs": "marries"
+  },
+  "nounForms": null,
+  "formsNote": "Kata kerja beraturan: marry menjadi married untuk yang sudah lewat, marrying untuk yang sedang berlangsung, dan marries untuk he/she/it."
+ },
+ "matter": {
+  "sentenceId": "Tidak peduli kapan. Tidak peduli berapa lama.",
+  "ipa": "ˈmætər",
+  "pos": "kata benda (kata kerja)",
+  "senses": [
+   {
+    "meaning": "tidak peduli",
+    "example": "No matter when you come, we will be happy.",
+    "exampleId": "Tidak peduli kapan kamu datang, kami akan senang."
+   },
+   {
+    "meaning": "masalah atau hal",
+    "example": "This is a serious matter we must talk about today.",
+    "exampleId": "Ini adalah masalah serius yang harus kita bicarakan hari ini."
+   },
+   {
+    "meaning": "berarti atau penting",
+    "example": "Your kindness matters a lot to me and my family.",
+    "exampleId": "Kebaikanmu sangat berarti bagi saya dan keluarga saya."
+   }
+  ],
+  "explanation": "Matter artinya hal atau masalah yang dibicarakan. Kata ini juga dipakai dalam 'no matter' yang berarti tidak peduli. Contohnya, 'no matter when' artinya tidak peduli kapan.",
+  "verbForms": {
+   "v1": "matter",
+   "v2": "mattered",
+   "v3": "mattered",
+   "ving": "mattering",
+   "vs": "matters"
+  },
+  "nounForms": {
+   "singular": "matter",
+   "plural": "matters"
+  },
+  "formsNote": "Kata benda: tambah -s untuk banyak; kata kerja beraturan: tambah -ed untuk kejadian yang sudah lewat."
+ },
+ "mind": {
+  "sentenceId": "Pembaca pikiran?! Kamu bisa membaca pikiranku?!",
+  "ipa": "maɪnd",
+  "pos": "kata benda (kata kerja)",
+  "senses": [
+   {
+    "meaning": "pikiran",
+    "example": "I can read your mind when you look at me.",
+    "exampleId": "Aku bisa membaca pikiranmu saat kamu menatapku."
+   },
+   {
+    "meaning": "keberatan atau peduli",
+    "example": "Do you mind if I open the window now?",
+    "exampleId": "Apakah kamu keberatan jika aku membuka jendela sekarang?"
+   },
+   {
+    "meaning": "ingatan",
+    "example": "His name stays in my mind even after many years.",
+    "exampleId": "Namanya tetap ada di ingatanku bahkan setelah bertahun-tahun."
+   }
+  ],
+  "explanation": "Mind artinya pikiran, yaitu bagian di kepala yang dipakai untuk berpikir dan mengingat. Kata ini juga bisa menjadi kata kerja yang artinya peduli atau keberatan. Contohnya, 'Do you mind?' artinya kamu keberatan tidak?",
+  "verbForms": {
+   "v1": "mind",
+   "v2": "minded",
+   "v3": "minded",
+   "ving": "minding",
+   "vs": "minds"
+  },
+  "nounForms": {
+   "singular": "mind",
+   "plural": "minds"
+  },
+  "formsNote": "Kata benda: tambah -s untuk banyak; kata kerja beraturan: tambah -ed untuk kejadian yang sudah lewat."
+ },
+ "minute": {
+  "sentenceId": "Hei, hei! Tunggu sebentar, tunggu sebentar!",
+  "ipa": "ˈmɪnɪt",
+  "pos": "kata benda",
+  "senses": [
+   {
+    "meaning": "sebentar; sesaat",
+    "example": "Wait a minute, I need to find my shoes first.",
+    "exampleId": "Tunggu sebentar, aku perlu mencari sepatuku dulu."
+   },
+   {
+    "meaning": "menit (60 detik)",
+    "example": "The bus will arrive in five minutes, so please wait here.",
+    "exampleId": "Bus akan datang dalam lima menit, jadi tolong tunggu di sini."
+   }
+  ],
+  "explanation": "Minute biasanya berarti menit, yaitu waktu yang lamanya 60 detik. Dalam percakapan, 'wait a minute' berarti tunggu sebentar. Contohnya, kamu bilang 'wait a minute' saat perlu berpikir dulu.",
+  "verbForms": null,
+  "nounForms": {
+   "singular": "minute",
+   "plural": "minutes"
+  },
+  "formsNote": "Untuk banyak, tambah -s: minute jadi minutes."
+ },
+ "missing": {
+  "sentenceId": "Anjingnya hilang.",
+  "ipa": "ˈmɪsɪŋ",
+  "pos": "kata sifat",
+  "senses": [
+   {
+    "meaning": "hilang",
+    "example": "My cat is missing, so we are looking for it.",
+    "exampleId": "Kucingku hilang, jadi kami sedang mencarinya."
+   },
+   {
+    "meaning": "kurang; tidak lengkap",
+    "example": "A missing word makes this sentence wrong and hard to read.",
+    "exampleId": "Satu kata yang hilang membuat kalimat ini salah dan sulit dibaca."
+   }
+  ],
+  "explanation": "Missing artinya hilang, yaitu sesuatu tidak ada di tempatnya. Kata ini dipakai saat barang atau hewan tidak bisa ditemukan. Contohnya, 'Her dog is missing' artinya anjingnya hilang.",
+  "verbForms": null,
+  "nounForms": null,
+  "formsNote": null
+ },
+ "moment": {
+  "sentenceId": "Tunggu sebentar. Tunggu sebentar saja.",
+  "ipa": "ˈmoʊmənt",
+  "pos": "kata benda",
+  "senses": [
+   {
+    "meaning": "sebentar; sesaat",
+    "example": "Please wait a moment while I find my bag.",
+    "exampleId": "Tolong tunggu sebentar sementara aku mencari tasku."
+   },
+   {
+    "meaning": "saat; waktu singkat",
+    "example": "That was the best moment of my whole day.",
+    "exampleId": "Itu adalah saat terbaik sepanjang hariku."
+   }
+  ],
+  "explanation": "Moment artinya sebentar atau saat yang singkat. Kata ini dipakai saat kita minta orang menunggu, seperti 'wait a moment'. Contohnya, 'wait a moment' berarti tunggu sebentar.",
+  "verbForms": null,
+  "nounForms": {
+   "singular": "moment",
+   "plural": "moments"
+  },
+  "formsNote": "Untuk banyak, tambah -s: moment jadi moments."
+ },
+ "money": {
+  "sentenceId": "Aku akan mendapatkan lebih banyak uang dengan uang itu.",
+  "ipa": "ˈmʌni",
+  "pos": "kata benda",
+  "senses": [
+   {
+    "meaning": "uang",
+    "example": "I keep my money in a small blue wallet.",
+    "exampleId": "Aku menyimpan uangku di dompet biru kecil."
+   },
+   {
+    "meaning": "harta; kekayaan",
+    "example": "His family has enough money to buy a big house.",
+    "exampleId": "Keluarganya punya cukup uang untuk membeli rumah besar."
+   }
+  ],
+  "explanation": "Money artinya uang, yaitu alat untuk membeli barang. Uang tidak bisa dihitung satu per satu, jadi kita tidak bilang 'moneys'. Contohnya, 'I have money' artinya aku punya uang.",
+  "verbForms": null,
+  "nounForms": {
+   "singular": "money",
+   "plural": "-"
+  },
+  "formsNote": "Tidak bisa dihitung, jadi tidak pakai -s."
+ },
+ "morning": {
+  "sentenceId": "Pagi, Yu-chan. - Pagi. - Pagi, Yu-chan.",
+  "ipa": "ˈmɔːrnɪŋ",
+  "pos": "kata benda",
+  "senses": [
+   {
+    "meaning": "waktu pagi",
+    "example": "I wake up early every morning to go to school.",
+    "exampleId": "Aku bangun pagi setiap hari untuk pergi ke sekolah."
+   },
+   {
+    "meaning": "sapaan selamat pagi",
+    "example": "Morning, everyone! Did you sleep well last night?",
+    "exampleId": "Pagi, semuanya! Apakah kalian tidur nyenyak tadi malam?"
+   }
+  ],
+  "explanation": "Morning artinya waktu pagi, saat matahari baru terbit. Orang juga memakai kata ini untuk menyapa teman saat bertemu di pagi hari, misalnya 'Morning!' Kita pakai kata ini setiap hari.",
+  "verbForms": null,
+  "nounForms": {
+   "singular": "morning",
+   "plural": "mornings"
+  },
+  "formsNote": "Kata benda ini bisa jadi banyak dengan menambah -s: morning jadi mornings."
+ },
+ "news": {
+  "sentenceId": "Aku punya kabar buruk dan kabar buruk.",
+  "ipa": "njuːz",
+  "pos": "kata benda",
+  "senses": [
+   {
+    "meaning": "kabar atau berita",
+    "example": "My mother watches the news on television every evening.",
+    "exampleId": "Ibuku menonton berita di televisi setiap malam."
+   },
+   {
+    "meaning": "kabar tentang seseorang",
+    "example": "I have good news: my sister passed the exam!",
+    "exampleId": "Aku punya kabar baik: adikku lulus ujian!"
+   }
+  ],
+  "explanation": "News artinya kabar atau berita tentang sesuatu yang baru terjadi. Orang memakai kata ini saat memberi tahu hal penting, misalnya kabar baik atau kabar buruk.",
+  "verbForms": null,
+  "nounForms": {
+   "singular": "news",
+   "plural": "-"
+  },
+  "formsNote": "Kata benda ini tidak bisa dihitung, jadi tidak pernah ditambah -s."
+ },
+ "nice": {
+  "sentenceId": "Bagus! Bagus! Aku juga mau satu!",
+  "ipa": "naɪs",
+  "pos": "kata sifat",
+  "senses": [
+   {
+    "meaning": "bagus, menyenangkan",
+    "example": "That is a nice idea for our class project.",
+    "exampleId": "Itu ide bagus untuk proyek kelas kami."
+   },
+   {
+    "meaning": "baik hati, ramah",
+    "example": "My new neighbor is very nice to everyone.",
+    "exampleId": "Tetangga baruku sangat baik kepada semua orang."
+   },
+   {
+    "meaning": "enak, menyenangkan",
+    "example": "We had a nice picnic in the park yesterday.",
+    "exampleId": "Kami piknik yang menyenangkan di taman kemarin."
+   }
+  ],
+  "explanation": "Nice artinya bagus atau menyenangkan. Kita memakai kata ini untuk memuji sesuatu yang indah, enak, atau baik, misalnya makanan enak atau teman yang ramah.",
+  "verbForms": null,
+  "nounForms": null,
+  "formsNote": null
+ },
+ "night": {
+  "sentenceId": "Selamat malam, Navi. Selamat malam, Lain.",
+  "ipa": "naɪt",
+  "pos": "kata benda",
+  "senses": [
+   {
+    "meaning": "sapaan selamat malam",
+    "example": "Good night, everyone! See you again tomorrow morning.",
+    "exampleId": "Selamat malam, semuanya! Sampai jumpa lagi besok pagi."
+   },
+   {
+    "meaning": "waktu malam",
+    "example": "The moon shines brightly in the sky at night.",
+    "exampleId": "Bulan bersinar terang di langit pada malam hari."
+   }
+  ],
+  "explanation": "Night artinya malam, yaitu waktu ketika langit gelap dan orang biasanya tidur. Kata ini juga dipakai dalam sapaan 'Good night' yang artinya selamat malam.",
+  "verbForms": null,
+  "nounForms": {
+   "singular": "night",
+   "plural": "nights"
+  },
+  "formsNote": "Kata benda ini bisa jadi banyak dengan menambah -s: night jadi nights."
+ },
+ "office": {
+  "sentenceId": "Lettie, kenapa tidak pakai kantor saja?",
+  "ipa": "ˈɑːfɪs",
+  "pos": "kata benda",
+  "senses": [
+   {
+    "meaning": "kantor tempat kerja",
+    "example": "My father goes to his office early every morning.",
+    "exampleId": "Ayahku pergi ke kantornya pagi-pagi setiap hari."
+   },
+   {
+    "meaning": "ruang kantor",
+    "example": "The teacher's office is next to the library.",
+    "exampleId": "Kantor guru ada di sebelah perpustakaan."
+   }
+  ],
+  "explanation": "Office artinya kantor, yaitu tempat orang bekerja. Biasanya ada meja, komputer, dan kursi di sana. Orang dewasa pergi ke kantor setiap hari kerja.",
+  "verbForms": null,
+  "nounForms": {
+   "singular": "office",
+   "plural": "offices"
+  },
+  "formsNote": "Kata benda ini bisa jadi banyak dengan menambah -s: office jadi offices."
+ },
+ "party": {
+  "sentenceId": "Bukan hanya pesta hari ini... Pestanya sudah selesai.",
+  "ipa": "ˈpɑːrti",
+  "pos": "kata benda (kata kerja)",
+  "senses": [
+   {
+    "meaning": "pesta, acara berkumpul",
+    "example": "We are going to a birthday party at my friend's house.",
+    "exampleId": "Kami akan pergi ke pesta ulang tahun di rumah temanku."
+   },
+   {
+    "meaning": "partai politik",
+    "example": "My uncle is a member of a political party.",
+    "exampleId": "Pamanku adalah anggota sebuah partai politik."
+   },
+   {
+    "meaning": "kelompok orang",
+    "example": "A party of tourists visited the museum today.",
+    "exampleId": "Sekelompok turis mengunjungi museum hari ini."
+   }
+  ],
+  "explanation": "Party artinya pesta, yaitu acara berkumpul untuk bersenang-senang, misalnya ulang tahun. Biasanya ada kue dan musik. Kata ini juga bisa berarti partai politik.",
+  "verbForms": {
+   "v1": "party",
+   "v2": "partied",
+   "v3": "partied",
+   "ving": "partying",
+   "vs": "parties"
+  },
+  "nounForms": {
+   "singular": "party",
+   "plural": "parties"
+  },
+  "formsNote": "Kata benda ini jadi parties untuk banyak, dan kata kerjanya jadi partied untuk kejadian lewat."
+ },
+ "pass": {
+  "sentenceId": "Ayo, ayo! Umpan! Umpan bolanya!",
+  "ipa": "pæs",
+  "pos": "kata kerja (kata benda)",
+  "senses": [
+   {
+    "meaning": "mengoper bola kepada teman",
+    "example": "Please pass the ball to your teammate before you shoot.",
+    "exampleId": "Tolong oper bola itu ke temanmu sebelum kamu menembak."
+   },
+   {
+    "meaning": "lulus ujian atau tes",
+    "example": "She studied hard and passed the math test easily.",
+    "exampleId": "Dia belajar keras dan lulus ujian matematika dengan mudah."
+   },
+   {
+    "meaning": "melewati atau melintasi",
+    "example": "We pass the small shop on our way to school.",
+    "exampleId": "Kami melewati toko kecil itu dalam perjalanan ke sekolah."
+   }
+  ],
+  "explanation": "Kata pass berarti memberikan bola kepada teman satu tim. Kita juga memakai pass saat lulus ujian atau melewati suatu tempat. Contohnya, saat bermain sepak bola, kamu mengoper bola ke temanmu.",
+  "verbForms": {
+   "v1": "pass",
+   "v2": "passed",
+   "v3": "passed",
+   "ving": "passing",
+   "vs": "passes"
+  },
+  "nounForms": {
+   "singular": "pass",
+   "plural": "passes"
+  },
+  "formsNote": "Kata kerja beraturan: tambah -ed jadi passed; untuk benda jamak, tambah -es jadi passes."
+ },
+ "pay": {
+  "sentenceId": "Bayar apa yang seharusnya kamu bayar!",
+  "ipa": "peɪ",
+  "pos": "kata kerja (kata benda)",
+  "senses": [
+   {
+    "meaning": "membayar barang atau jasa",
+    "example": "I will pay for my lunch at the school canteen.",
+    "exampleId": "Aku akan membayar makan siangku di kantin sekolah."
+   },
+   {
+    "meaning": "melunasi tagihan",
+    "example": "My father pays the electricity bill at the end of every month.",
+    "exampleId": "Ayahku membayar tagihan listrik di akhir setiap bulan."
+   },
+   {
+    "meaning": "menderita karena kesalahan",
+    "example": "If you break the rule, you will pay for it.",
+    "exampleId": "Kalau kamu melanggar aturan, kamu akan menanggung akibatnya."
+   }
+  ],
+  "explanation": "Pay artinya memberikan uang untuk membeli barang atau jasa. Kita juga memakai pay saat membayar tagihan. Misalnya, kamu membayar makanan di kantin sekolah dengan uang jajan.",
+  "verbForms": {
+   "v1": "pay",
+   "v2": "paid",
+   "v3": "paid",
+   "ving": "paying",
+   "vs": "pays"
+  },
+  "nounForms": {
+   "singular": "pay",
+   "plural": "-"
+  },
+  "formsNote": "Kata kerja tidak beraturan: pay menjadi paid; sebagai benda, pay berarti gaji dan tidak dijamakkan."
+ },
+ "person": {
+  "sentenceId": "Ini orang bernama Spike dan orang bernama Jet.",
+  "ipa": "ˈpɜːsən",
+  "pos": "kata benda",
+  "senses": [
+   {
+    "meaning": "orang atau manusia",
+    "example": "Every person in the class must bring a pencil.",
+    "exampleId": "Setiap orang di kelas harus membawa pensil."
+   },
+   {
+    "meaning": "seseorang yang bersifat tertentu",
+    "example": "A friendly person can make new friends easily.",
+    "exampleId": "Orang yang ramah mudah mendapat teman baru."
+   }
+  ],
+  "explanation": "Person artinya orang. Kata ini dipakai untuk menyebut satu manusia, misalnya teman atau guru. Kamu bisa memakai person untuk menyebut siapa saja.",
+  "verbForms": null,
+  "nounForms": {
+   "singular": "person",
+   "plural": "people"
+  },
+  "formsNote": "Untuk menyebut banyak orang, person berubah menjadi people, bukan persons."
+ },
+ "phone": {
+  "sentenceId": "Nomor telepon itu tersimpan di ponselku.",
+  "ipa": "foʊn",
+  "pos": "kata benda (kata kerja)",
+  "senses": [
+   {
+    "meaning": "telepon atau ponsel",
+    "example": "My phone is ringing because my grandma is calling.",
+    "exampleId": "Ponselku berbunyi karena nenek menelepon."
+   },
+   {
+    "meaning": "menelepon seseorang",
+    "example": "I will phone my mother when I arrive at school.",
+    "exampleId": "Aku akan menelepon ibuku saat sudah sampai di sekolah."
+   }
+  ],
+  "explanation": "Phone adalah alat untuk menelepon atau mengirim pesan. Sekarang banyak orang memakai phone genggam yang disebut ponsel. Contohnya, kamu memakai phone untuk menelepon ayahmu.",
+  "verbForms": {
+   "v1": "phone",
+   "v2": "phoned",
+   "v3": "phoned",
+   "ving": "phoning",
+   "vs": "phones"
+  },
+  "nounForms": {
+   "singular": "phone",
+   "plural": "phones"
+  },
+  "formsNote": "Untuk benda, tambah -s jadi phones; untuk kata kerja, tambah -ed jadi phoned."
+ },
+ "pick": {
+  "sentenceId": "Tidak ada yang akan menjemputku.",
+  "ipa": "pɪk",
+  "pos": "kata kerja",
+  "senses": [
+   {
+    "meaning": "menjemput seseorang",
+    "example": "My dad will pick me up after school today.",
+    "exampleId": "Ayahku akan menjemputku sepulang sekolah hari ini."
+   },
+   {
+    "meaning": "memilih sesuatu",
+    "example": "You can pick any book from the shelf.",
+    "exampleId": "Kamu boleh memilih buku apa saja dari rak."
+   },
+   {
+    "meaning": "memetik buah atau bunga",
+    "example": "We pick ripe mangoes from the tree in our yard.",
+    "exampleId": "Kami memetik mangga matang dari pohon di halaman."
+   }
+  ],
+  "explanation": "Pick artinya mengambil atau menjemput sesuatu. Kata ini juga dipakai saat memilih dan memetik buah. Misalnya, ayah menjemputmu di sekolah atau kamu memetik mangga.",
+  "verbForms": {
+   "v1": "pick",
+   "v2": "picked",
+   "v3": "picked",
+   "ving": "picking",
+   "vs": "picks"
+  },
+  "nounForms": null,
+  "formsNote": "Kata kerja beraturan: tambah -ed untuk kejadian yang sudah lewat, jadi pick menjadi picked."
+ },
+ "picture": {
+  "sentenceId": "Aku tahu! Foto! Ayo kita berfoto!",
+  "ipa": "ˈpɪktʃər",
+  "pos": "kata benda (kata kerja)",
+  "senses": [
+   {
+    "meaning": "gambar atau foto",
+    "example": "There is a beautiful picture of a beach on the wall.",
+    "exampleId": "Ada gambar pantai yang indah di dinding."
+   },
+   {
+    "meaning": "membayangkan sesuatu",
+    "example": "Can you picture yourself standing on a big stage?",
+    "exampleId": "Bisakah kamu membayangkan dirimu berdiri di panggung besar?"
+   }
+  ],
+  "explanation": "Picture adalah gambar atau foto. Kita juga memakai picture saat membayangkan sesuatu di kepala. Contohnya, kamu mengambil foto temanmu dengan ponsel.",
+  "verbForms": {
+   "v1": "picture",
+   "v2": "pictured",
+   "v3": "pictured",
+   "ving": "picturing",
+   "vs": "pictures"
+  },
+  "nounForms": {
+   "singular": "picture",
+   "plural": "pictures"
+  },
+  "formsNote": "Untuk benda, tambah -s jadi pictures; untuk kata kerja, tambah -ed jadi pictured."
+ },
+ "piece": {
+  "sentenceId": "Lagu Bach yang wajib... Lagu Bach yang wajib...",
+  "ipa": "piːs",
+  "pos": "kata benda",
+  "senses": [
+   {
+    "meaning": "karya musik, lagu",
+    "example": "She played a beautiful piece on the piano.",
+    "exampleId": "Dia memainkan sebuah lagu indah di piano."
+   },
+   {
+    "meaning": "potongan, bagian",
+    "example": "Can I have a piece of bread, please?",
+    "exampleId": "Bolehkah aku minta sepotong roti?"
+   },
+   {
+    "meaning": "selembar, keping",
+    "example": "Write your name on a piece of paper.",
+    "exampleId": "Tulis namamu di selembar kertas."
+   }
+  ],
+  "explanation": "Kata 'piece' berarti satu bagian atau potongan dari sesuatu. Misalnya sepotong kue atau selembar kertas. Kata ini juga dipakai untuk menyebut satu lagu atau karya seni.",
+  "verbForms": null,
+  "nounForms": {
+   "singular": "piece",
+   "plural": "pieces"
+  },
+  "formsNote": "Untuk banyak, tambah -s: piece jadi pieces."
+ },
+ "play": {
+  "sentenceId": "Sebuah p-pementasan. Pementasan apa?",
+  "ipa": "pleɪ",
+  "pos": "kata benda (kata kerja)",
+  "senses": [
+   {
+    "meaning": "pertunjukan drama, pementasan",
+    "example": "We watched a school play in the hall.",
+    "exampleId": "Kami menonton pertunjukan drama sekolah di aula."
+   },
+   {
+    "meaning": "bermain",
+    "example": "The children play football in the park every afternoon.",
+    "exampleId": "Anak-anak bermain sepak bola di taman setiap sore."
+   },
+   {
+    "meaning": "memainkan alat musik",
+    "example": "My sister can play the piano very well.",
+    "exampleId": "Kakak perempuanku bisa memainkan piano dengan sangat baik."
+   }
+  ],
+  "explanation": "Kata 'play' bisa berarti pertunjukan drama di panggung. Kata ini juga berarti melakukan permainan yang menyenangkan. Misalnya, anak-anak bermain bola atau seseorang memainkan piano.",
+  "verbForms": {
+   "v1": "play",
+   "v2": "played",
+   "v3": "played",
+   "ving": "playing",
+   "vs": "plays"
+  },
+  "nounForms": {
+   "singular": "play",
+   "plural": "plays"
+  },
+  "formsNote": "Kata kerja beraturan: tambah -ed untuk yang sudah lewat, jadi played. Untuk banyak, tambah -s: play jadi plays."
+ },
+ "police": {
+  "sentenceId": "Tidak! Panggil polisi! Seseorang, panggil polisi!",
+  "ipa": "pəˈliːs",
+  "pos": "kata benda",
+  "senses": [
+   {
+    "meaning": "polisi yang menjaga keamanan",
+    "example": "The police protect people and keep the city safe.",
+    "exampleId": "Polisi melindungi orang dan menjaga kota tetap aman."
+   },
+   {
+    "meaning": "petugas polisi",
+    "example": "A police officer stopped the car on the road.",
+    "exampleId": "Seorang polisi menghentikan mobil di jalan."
+   },
+   {
+    "meaning": "kepolisian",
+    "example": "He joined the police after he finished high school.",
+    "exampleId": "Dia bergabung dengan kepolisian setelah lulus sekolah menengah."
+   }
+  ],
+  "explanation": "Kata 'police' berarti polisi, orang yang menjaga keamanan dan ketertiban. Kita memanggil polisi saat ada masalah berbahaya atau butuh pertolongan. Polisi memakai seragam dan bertugas di jalan serta di kantor polisi.",
+  "verbForms": null,
+  "nounForms": {
+   "singular": "police",
+   "plural": "-"
+  },
+  "formsNote": "Kata 'police' sudah berarti banyak polisi, jadi tidak ditambah -s."
+ },
+ "president": {
+  "sentenceId": "Sekali ketua kelas, selalu ketua kelas!",
+  "ipa": "ˈprezɪdənt",
+  "pos": "kata benda",
+  "senses": [
+   {
+    "meaning": "ketua kelas atau organisasi",
+    "example": "She was elected the new class president last week.",
+    "exampleId": "Dia dipilih menjadi ketua kelas baru minggu lalu."
+   },
+   {
+    "meaning": "presiden negara",
+    "example": "The president gave a speech on television yesterday.",
+    "exampleId": "Presiden menyampaikan pidato di televisi kemarin."
+   },
+   {
+    "meaning": "ketua sebuah klub",
+    "example": "He became the new president of the club.",
+    "exampleId": "Dia menjadi ketua baru klub itu."
+   }
+  ],
+  "explanation": "Kata 'president' berarti pemimpin atau ketua. Di sekolah, ketua kelas disebut class president. Di negara, presiden adalah pemimpin tertinggi.",
+  "verbForms": null,
+  "nounForms": {
+   "singular": "president",
+   "plural": "presidents"
+  },
+  "formsNote": "Untuk banyak, tambah -s: president jadi presidents."
+ },
+ "pretty": {
+  "sentenceId": "Apakah itu cantik? Itu sangat, sangat cantik.",
+  "ipa": "ˈprɪti",
+  "pos": "kata sifat (kata keterangan)",
+  "senses": [
+   {
+    "meaning": "cantik, elok",
+    "example": "She wore a pretty dress to the party.",
+    "exampleId": "Dia memakai gaun cantik ke pesta."
+   },
+   {
+    "meaning": "cukup, agak",
+    "example": "The test was pretty easy for me today.",
+    "exampleId": "Tes itu cukup mudah bagiku hari ini."
+   },
+   {
+    "meaning": "indah",
+    "example": "The view from the hill is very pretty.",
+    "exampleId": "Pemandangan dari bukit itu sangat indah."
+   }
+  ],
+  "explanation": "Kata 'pretty' berarti cantik atau indah. Kata ini dipakai untuk memuji seseorang atau sesuatu yang enak dilihat. Kadang 'pretty' juga berarti cukup, misalnya pretty good artinya cukup bagus.",
+  "verbForms": null,
+  "nounForms": null,
+  "formsNote": null
+ },
+ "promise": {
+  "sentenceId": "Baiklah... Janji adalah janji.",
+  "ipa": "ˈprɒmɪs",
+  "pos": "kata benda (kata kerja)",
+  "senses": [
+   {
+    "meaning": "janji",
+    "example": "I made a promise to help my friend.",
+    "exampleId": "Aku membuat janji untuk membantu temanku."
+   },
+   {
+    "meaning": "berjanji",
+    "example": "She promised to call me after school today.",
+    "exampleId": "Dia berjanji akan meneleponku setelah sekolah hari ini."
+   },
+   {
+    "meaning": "menjanjikan sesuatu",
+    "example": "The teacher promised us a fun activity today.",
+    "exampleId": "Guru menjanjikan kami kegiatan yang menyenangkan hari ini."
+   }
+  ],
+  "explanation": "Kata 'promise' berarti janji, sesuatu yang kita katakan akan kita lakukan. Kalau kita berjanji, kita harus menepatinya. Misalnya, berjanji akan datang tepat waktu.",
+  "verbForms": {
+   "v1": "promise",
+   "v2": "promised",
+   "v3": "promised",
+   "ving": "promising",
+   "vs": "promises"
+  },
+  "nounForms": {
+   "singular": "promise",
+   "plural": "promises"
+  },
+  "formsNote": "Kata kerja beraturan: tambah -ed jadi promised. Untuk banyak, tambah -s: promise jadi promises."
+ },
+ "question": {
+  "sentenceId": "Jangan jawab pertanyaanku dengan pertanyaan!",
+  "ipa": "ˈkwɛstʃən",
+  "pos": "kata benda (kata kerja)",
+  "senses": [
+   {
+    "meaning": "pertanyaan",
+    "example": "The teacher asked a difficult question about the story.",
+    "exampleId": "Guru mengajukan pertanyaan sulit tentang cerita itu."
+   },
+   {
+    "meaning": "menanyakan; mempertanyakan",
+    "example": "The police questioned the man about the missing bicycle.",
+    "exampleId": "Polisi menanyakan kepada pria itu tentang sepeda yang hilang."
+   },
+   {
+    "meaning": "soal; pertanyaan ujian",
+    "example": "Please read every question on the test carefully before you answer.",
+    "exampleId": "Tolong baca setiap soal di ujian dengan teliti sebelum menjawab."
+   }
+  ],
+  "explanation": "Pertanyaan adalah kalimat yang dipakai untuk meminta jawaban. Contohnya, saat kamu bertanya 'Kamu mau ke mana?'. Kata ini juga bisa berarti menanyakan sesuatu kepada orang lain, misalnya polisi menanyakan kejadian.",
+  "verbForms": {
+   "v1": "question",
+   "v2": "questioned",
+   "v3": "questioned",
+   "ving": "questioning",
+   "vs": "questions"
+  },
+  "nounForms": {
+   "singular": "question",
+   "plural": "questions"
+  },
+  "formsNote": "Kata benda: jamak tambah -s (questions). Kata kerja beraturan: tambah -ed untuk yang sudah lewat."
+ },
+ "quick": {
+  "sentenceId": "Sepuluh tahun itu lewat dengan cepat.",
+  "ipa": "kwɪk",
+  "pos": "kata sifat (kata keterangan)",
+  "senses": [
+   {
+    "meaning": "cepat; dengan cepat",
+    "example": "She walked quick because the rain was getting heavier.",
+    "exampleId": "Dia berjalan cepat karena hujannya makin deras."
+   },
+   {
+    "meaning": "cepat; tidak lama",
+    "example": "We ate a quick lunch before going back to class.",
+    "exampleId": "Kami makan siang cepat sebelum kembali ke kelas."
+   },
+   {
+    "meaning": "lekas; segera",
+    "example": "My big brother is quick to help when I need him.",
+    "exampleId": "Kakakku lekas membantu saat aku membutuhkannya."
+   }
+  ],
+  "explanation": "Cepat artinya tidak lama atau bergerak dengan kecepatan tinggi. Misalnya, kalau kamu berlari cepat, kamu sampai duluan di sekolah. Kata ini juga dipakai untuk hal yang singkat, seperti makan siang cepat.",
+  "verbForms": null,
+  "nounForms": null,
+  "formsNote": "Kata sifat: tambah -er dan -est untuk membandingkan, jadi quicker dan quickest."
+ },
+ "ready": {
+  "sentenceId": "Siap? Lawan! Lawan! Lawan! Siap? Lawan!",
+  "ipa": "ˈrɛdi",
+  "pos": "kata sifat",
+  "senses": [
+   {
+    "meaning": "siap untuk bertarung atau berangkat",
+    "example": "Are you ready to start the game now?",
+    "exampleId": "Apakah kamu siap memulai permainan sekarang?"
+   },
+   {
+    "meaning": "sudah selesai; siap dipakai",
+    "example": "Dinner is ready, so please wash your hands and sit down.",
+    "exampleId": "Makan malam sudah siap, jadi tolong cuci tanganmu dan duduk."
+   },
+   {
+    "meaning": "bersedia; mau",
+    "example": "She is always ready to help her friends with homework.",
+    "exampleId": "Dia selalu bersedia membantu teman-temannya mengerjakan PR."
+   }
+  ],
+  "explanation": "Siap artinya sudah selesai bersiap-siap untuk melakukan sesuatu. Misalnya, sebelum lomba lari kamu berdiri di garis start dan menunggu aba-aba. Kata ini juga dipakai kalau sesuatu sudah selesai, seperti makanan sudah siap dimakan.",
+  "verbForms": null,
+  "nounForms": null,
+  "formsNote": "Kata sifat: untuk membandingkan, tambah -ier dan -iest, jadi readier dan readiest."
+ },
+ "remember": {
+  "sentenceId": "Ingat, kamu harus ingat. Ingat akar-akarmu.",
+  "ipa": "rɪˈmɛmbər",
+  "pos": "kata kerja",
+  "senses": [
+   {
+    "meaning": "mengingat; mengingat kembali",
+    "example": "I still remember the day we first met at school.",
+    "exampleId": "Aku masih mengingat hari ketika kita pertama bertemu di sekolah."
+   },
+   {
+    "meaning": "ingat untuk melakukan",
+    "example": "Remember to bring your umbrella because it may rain today.",
+    "exampleId": "Ingat membawa payungmu karena mungkin hujan hari ini."
+   },
+   {
+    "meaning": "mengingat nama atau orang",
+    "example": "Can you remember the name of our new teacher?",
+    "exampleId": "Bisakah kamu mengingat nama guru baru kita?"
+   }
+  ],
+  "explanation": "Mengingat artinya membuat sesuatu tetap ada di pikiranmu. Misalnya, kamu mengingat nama temanmu atau mengingat janji untuk membawa buku. Kata ini dipakai saat kita tidak lupa tentang seseorang atau sesuatu.",
+  "verbForms": {
+   "v1": "remember",
+   "v2": "remembered",
+   "v3": "remembered",
+   "ving": "remembering",
+   "vs": "remembers"
+  },
+  "nounForms": null,
+  "formsNote": "Kata kerja beraturan: tambah -ed untuk kejadian yang sudah lewat, jadi remembered."
+ },
+ "return": {
+  "sentenceId": "Kembali ke rak buku. Ayo! Kembali!",
+  "ipa": "rɪˈtɜrn",
+  "pos": "kata kerja (kata benda)",
+  "senses": [
+   {
+    "meaning": "kembali ke suatu tempat",
+    "example": "Please return to your seat before the lesson starts.",
+    "exampleId": "Tolong kembali ke kursimu sebelum pelajaran dimulai."
+   },
+   {
+    "meaning": "mengembalikan sesuatu",
+    "example": "I must return this library book by Friday afternoon.",
+    "exampleId": "Aku harus mengembalikan buku perpustakaan ini sebelum Jumat sore."
+   },
+   {
+    "meaning": "kembalinya; pengembalian",
+    "example": "The return of the lost cat made everyone happy.",
+    "exampleId": "Kembalinya kucing yang hilang membuat semua orang senang."
+   }
+  ],
+  "explanation": "Kembali artinya pergi ke tempat semula atau datang lagi. Misalnya, setelah bermain di luar kamu kembali ke rumah. Kata ini juga dipakai untuk mengembalikan barang pinjaman, seperti buku ke perpustakaan.",
+  "verbForms": {
+   "v1": "return",
+   "v2": "returned",
+   "v3": "returned",
+   "ving": "returning",
+   "vs": "returns"
+  },
+  "nounForms": {
+   "singular": "return",
+   "plural": "returns"
+  },
+  "formsNote": "Kata kerja beraturan: tambah -ed (returned). Kata benda: jamak tambah -s (returns)."
+ },
+ "road": {
+  "sentenceId": "Sekarang kita sudah bertemu di jalan ini.",
+  "ipa": "roʊd",
+  "pos": "kata benda",
+  "senses": [
+   {
+    "meaning": "jalan raya; jalan",
+    "example": "We walked carefully along the road to the village.",
+    "exampleId": "Kami berjalan hati-hati di sepanjang jalan menuju desa."
+   },
+   {
+    "meaning": "jalan; cara menuju",
+    "example": "Reading every day is the road to becoming a good writer.",
+    "exampleId": "Membaca setiap hari adalah jalan untuk menjadi penulis yang baik."
+   }
+  ],
+  "explanation": "Jalan adalah jalur di tanah yang dibuat untuk dilalui mobil, sepeda, atau orang. Misalnya, kamu menyeberang jalan dengan hati-hati di zebra cross. Kata ini juga bisa berarti cara atau tujuan, seperti jalan menuju cita-cita.",
+  "verbForms": null,
+  "nounForms": {
+   "singular": "road",
+   "plural": "roads"
+  },
+  "formsNote": "Untuk banyak, tambah -s: road jadi roads."
+ },
+ "safe": {
+  "sentenceId": "Jadi dia aman? Raja aman? Ya.",
+  "ipa": "seɪf",
+  "pos": "kata sifat (kata benda)",
+  "senses": [
+   {
+    "meaning": "aman, tidak berbahaya",
+    "example": "The children are safe inside the house during the storm.",
+    "exampleId": "Anak-anak aman di dalam rumah saat badai."
+   },
+   {
+    "meaning": "brankas, kotak penyimpanan",
+    "example": "He keeps his money and important papers in a small safe.",
+    "exampleId": "Dia menyimpan uang dan surat penting di brankas kecil."
+   },
+   {
+    "meaning": "selamat, terlindungi",
+    "example": "Drive carefully at night so you get home safe.",
+    "exampleId": "Berkendara hati-hati di malam hari agar sampai rumah dengan selamat."
+   }
+  ],
+  "explanation": "Safe artinya tidak dalam bahaya atau tidak akan terluka. Kita bilang seseorang safe kalau dia aman dan terlindungi. Misalnya, anak yang memakai helm saat naik sepeda jadi safe.",
+  "verbForms": null,
+  "nounForms": {
+   "singular": "safe",
+   "plural": "safes"
+  },
+  "formsNote": "Kata sifat safe tidak berubah. Sebagai kata benda, untuk banyak tambah -s: safe jadi safes."
+ },
+ "send": {
+  "sentenceId": "Kirim dia ke neraka, teman-teman!",
+  "ipa": "send",
+  "pos": "kata kerja",
+  "senses": [
+   {
+    "meaning": "mengirim sesuatu",
+    "example": "Please send this letter to your grandmother today.",
+    "exampleId": "Tolong kirim surat ini ke nenekmu hari ini."
+   },
+   {
+    "meaning": "menyuruh pergi, mengusir",
+    "example": "The loud noise sent the birds flying away from the tree.",
+    "exampleId": "Suara berisik itu membuat burung-burung terbang menjauh dari pohon."
+   },
+   {
+    "meaning": "membuat, menyebabkan",
+    "example": "His funny joke sent everyone into a big laugh.",
+    "exampleId": "Lelucon lucunya membuat semua orang tertawa besar."
+   }
+  ],
+  "explanation": "Send artinya membuat sesuatu berpindah dari tempatmu ke tempat lain. Biasanya kita send surat atau pesan lewat pos atau internet. Contohnya, aku send pesan ke teman supaya dia datang.",
+  "verbForms": {
+   "v1": "send",
+   "v2": "sent",
+   "v3": "sent",
+   "ving": "sending",
+   "vs": "sends"
+  },
+  "nounForms": null,
+  "formsNote": "Kata kerja tidak beraturan: send berubah jadi sent untuk kejadian yang sudah lewat."
+ },
+ "ship": {
+  "sentenceId": "Kamu juga sudah siap melompat dari kapal.",
+  "ipa": "ʃɪp",
+  "pos": "kata benda (kata kerja)",
+  "senses": [
+   {
+    "meaning": "kapal laut",
+    "example": "The big ship carried many people across the sea.",
+    "exampleId": "Kapal besar itu membawa banyak orang menyeberangi laut."
+   },
+   {
+    "meaning": "mengirim barang",
+    "example": "They ship the fresh fruit to other islands every week.",
+    "exampleId": "Mereka mengirim buah segar ke pulau lain setiap minggu."
+   }
+  ],
+  "explanation": "Ship biasanya berarti kapal, yaitu kendaraan besar yang berjalan di laut. Orang naik ship untuk menyeberang laut atau mengirim barang. Contohnya, kapal membawa buah ke pulau lain.",
+  "verbForms": {
+   "v1": "ship",
+   "v2": "shipped",
+   "v3": "shipped",
+   "ving": "shipping",
+   "vs": "ships"
+  },
+  "nounForms": {
+   "singular": "ship",
+   "plural": "ships"
+  },
+  "formsNote": "Sebagai kata benda, tambah -s untuk banyak: ship jadi ships. Sebagai kata kerja, tambah -ed: ship jadi shipped."
+ },
+ "sick": {
+  "sentenceId": "Hebat, dari 'Keren!' jadi sakit!",
+  "ipa": "sɪk",
+  "pos": "kata sifat",
+  "senses": [
+   {
+    "meaning": "sakit, tidak sehat",
+    "example": "I felt sick after eating too much candy at the party.",
+    "exampleId": "Aku merasa sakit setelah makan terlalu banyak permen di pesta."
+   },
+   {
+    "meaning": "keren (bahasa gaul)",
+    "example": "That new skateboard trick was really sick, everyone cheered.",
+    "exampleId": "Trik skateboard baru itu benar-benar keren, semua orang bersorak."
+   },
+   {
+    "meaning": "mual, ingin muntah",
+    "example": "The boat ride made him feel sick and dizzy.",
+    "exampleId": "Naik perahu membuatnya merasa mual dan pusing."
+   }
+  ],
+  "explanation": "Sick biasanya berarti sakit, seperti ketika badanmu tidak enak dan harus istirahat. Kadang anak muda memakai sick untuk bilang 'keren'. Contohnya, temanmu bilang sick saat melihat trik sepeda yang hebat.",
+  "verbForms": null,
+  "nounForms": null,
+  "formsNote": null
+ },
+ "sit": {
+  "sentenceId": "Oho, lihat ini! Ayo, duduk, duduk! Terima kasih.",
+  "ipa": "sɪt",
+  "pos": "kata kerja",
+  "senses": [
+   {
+    "meaning": "duduk",
+    "example": "Please sit on the chair and wait for your turn.",
+    "exampleId": "Tolong duduk di kursi dan tunggu giliranmu."
+   },
+   {
+    "meaning": "hinggap, bertengger",
+    "example": "A little bird sits on the branch and sings.",
+    "exampleId": "Burung kecil hinggap di dahan dan bernyanyi."
+   },
+   {
+    "meaning": "berada, terletak",
+    "example": "The old book sits on the top shelf.",
+    "exampleId": "Buku tua itu berada di rak paling atas."
+   }
+  ],
+  "explanation": "Sit artinya duduk, yaitu menaruh badan di kursi atau lantai. Kita sit kalau mau istirahat atau belajar. Contohnya, guru bilang sit sebelum pelajaran dimulai.",
+  "verbForms": {
+   "v1": "sit",
+   "v2": "sat",
+   "v3": "sat",
+   "ving": "sitting",
+   "vs": "sits"
+  },
+  "nounForms": null,
+  "formsNote": "Kata kerja tidak beraturan: sit berubah jadi sat untuk kejadian yang sudah lewat, dan sitting untuk sedang berlangsung."
+ },
+ "son": {
+  "sentenceId": "Anak laki-laki?! Aku tidak butuh anak laki-laki!",
+  "ipa": "sʌn",
+  "pos": "kata benda",
+  "senses": [
+   {
+    "meaning": "anak laki-laki",
+    "example": "Their son plays football with his friends every afternoon.",
+    "exampleId": "Anak laki-laki mereka bermain sepak bola dengan temannya setiap sore."
+   },
+   {
+    "meaning": "panggilan untuk anak laki-laki",
+    "example": "Come here, son, and help me carry these bags.",
+    "exampleId": "Kemarilah, Nak, dan bantu aku membawa tas-tas ini."
+   }
+  ],
+  "explanation": "Son artinya anak laki-laki dari orang tua. Orang tua memanggil anak laki-lakinya dengan kata son. Contohnya, ayah berkata, 'Ini son saya,' saat memperkenalkan anaknya.",
+  "verbForms": null,
+  "nounForms": {
+   "singular": "son",
+   "plural": "sons"
+  },
+  "formsNote": "Untuk banyak, tambah -s: son jadi sons."
+ },
+ "song": {
+  "sentenceId": "Lagu favoritku adalah \"Crow Song.\"",
+  "ipa": "sɔːŋ",
+  "pos": "kata benda",
+  "senses": [
+   {
+    "meaning": "lagu yang dinyanyikan",
+    "example": "She sang a happy song at the school party.",
+    "exampleId": "Dia menyanyikan lagu yang ceria di pesta sekolah."
+   },
+   {
+    "meaning": "nyanyian burung",
+    "example": "A bird sang a sweet song outside my window.",
+    "exampleId": "Seekor burung menyanyikan lagu merdu di luar jendelaku."
+   }
+  ],
+  "explanation": "Lagu adalah bunyi musik yang dinyanyikan atau dimainkan. Orang menyanyikan lagu untuk bersenang-senang atau menghibur. Contohnya, kamu menyanyikan lagu favorit di sekolah.",
+  "verbForms": null,
+  "nounForms": {
+   "singular": "song",
+   "plural": "songs"
+  },
+  "formsNote": "Untuk banyak, tambah -s: song jadi songs."
+ },
+ "speak": {
+  "sentenceId": "Sisi kepala bertuliskan \"jangan berbicara\", sisi ekor bertuliskan \"berbicara\".",
+  "ipa": "spiːk",
+  "pos": "kata kerja",
+  "senses": [
+   {
+    "meaning": "berbicara dengan orang",
+    "example": "Please speak slowly so everyone can understand you.",
+    "exampleId": "Tolong berbicara pelan-pelan supaya semua orang bisa mengerti kamu."
+   },
+   {
+    "meaning": "menguasai suatu bahasa",
+    "example": "My aunt can speak three languages quite fluently.",
+    "exampleId": "Bibiku bisa berbicara tiga bahasa dengan cukup lancar."
+   },
+   {
+    "meaning": "berbicara di depan umum",
+    "example": "The teacher asked him to speak in front of the class.",
+    "exampleId": "Guru memintanya berbicara di depan kelas."
+   }
+  ],
+  "explanation": "Berbicara artinya mengeluarkan kata-kata dengan mulut. Kita berbicara untuk memberi tahu, bertanya, atau menjawab orang lain. Misalnya, kamu berbicara dengan guru saat bertanya.",
+  "verbForms": {
+   "v1": "speak",
+   "v2": "spoke",
+   "v3": "spoken",
+   "ving": "speaking",
+   "vs": "speaks"
+  },
+  "nounForms": null,
+  "formsNote": "Kata kerja tidak beraturan: speak berubah jadi spoke untuk kejadian lewat, dan spoken untuk sudah dilakukan."
+ },
+ "stay": {
+  "sentenceId": "Jangan mendekat! Jangan mendekat, kalian semua!",
+  "ipa": "steɪ",
+  "pos": "kata kerja",
+  "senses": [
+   {
+    "meaning": "tetap di tempat",
+    "example": "Stay back from the edge of the pool.",
+    "exampleId": "Jangan mendekat ke tepi kolam."
+   },
+   {
+    "meaning": "tinggal atau menginap",
+    "example": "We will stay at my grandmother's house for two nights.",
+    "exampleId": "Kami akan menginap di rumah nenek selama dua malam."
+   },
+   {
+    "meaning": "tetap dalam keadaan",
+    "example": "Please stay calm while we wait for the bus.",
+    "exampleId": "Tolong tetap tenang sementara kami menunggu bus."
+   }
+  ],
+  "explanation": "Stay artinya tetap di tempat atau tidak pergi. Kata ini juga dipakai saat kita menginap di rumah orang lain. Misalnya, kamu diminta stay back supaya tidak mendekat ke sesuatu yang berbahaya.",
+  "verbForms": {
+   "v1": "stay",
+   "v2": "stayed",
+   "v3": "stayed",
+   "ving": "staying",
+   "vs": "stays"
+  },
+  "nounForms": null,
+  "formsNote": "Kata kerja beraturan: tambah -ed untuk kejadian lewat, stay jadi stayed."
+ },
+ "story": {
+  "sentenceId": "Cerita apa itu? Cerita tentang Nobuo!",
+  "ipa": "ˈstɔːri",
+  "pos": "kata benda",
+  "senses": [
+   {
+    "meaning": "cerita atau kisah",
+    "example": "My grandfather told us a funny story about his childhood.",
+    "exampleId": "Kakekku menceritakan kepada kami cerita lucu tentang masa kecilnya."
+   },
+   {
+    "meaning": "kisah dalam buku",
+    "example": "The story in this book is about a brave little rabbit.",
+    "exampleId": "Cerita di buku ini tentang kelinci kecil yang pemberani."
+   }
+  ],
+  "explanation": "Story artinya cerita. Cerita bisa berupa dongeng, kejadian nyata, atau kisah dalam buku. Orang bercerita untuk menghibur atau memberi tahu sesuatu, seperti kakek yang bercerita sebelum tidur.",
+  "verbForms": null,
+  "nounForms": {
+   "singular": "story",
+   "plural": "stories"
+  },
+  "formsNote": "Untuk banyak, ubah -y jadi -ies: story jadi stories."
+ },
+ "straight": {
+  "sentenceId": "Lihat lurus ke depan dan duduklah tegak.",
+  "ipa": "streɪt",
+  "pos": "kata keterangan (kata sifat)",
+  "senses": [
+   {
+    "meaning": "lurus ke depan",
+    "example": "Walk straight ahead until you see the school gate.",
+    "exampleId": "Berjalan lurus ke depan sampai kamu melihat gerbang sekolah."
+   },
+   {
+    "meaning": "lurus tidak bengkok",
+    "example": "Draw a straight line from one dot to the other.",
+    "exampleId": "Gambar garis lurus dari satu titik ke titik lain."
+   },
+   {
+    "meaning": "terus terang",
+    "example": "Please give me a straight answer about your homework.",
+    "exampleId": "Tolong beri aku jawaban yang terus terang tentang PR-mu."
+   }
+  ],
+  "explanation": "Straight artinya lurus atau tegak, tidak bengkok. Kita memakai kata ini saat menunjukkan arah, seperti lurus ke depan. Saat duduk, straight berarti punggung tegak dan tidak membungkuk.",
+  "verbForms": null,
+  "nounForms": null,
+  "formsNote": null
+ },
+ "strong": {
+  "sentenceId": "Tetapi dia kuat hatinya. Sangat kuat.",
+  "ipa": "strɔːŋ",
+  "pos": "kata sifat",
+  "senses": [
+   {
+    "meaning": "kuat hati atau berani",
+    "example": "She stayed strong even when the test was hard.",
+    "exampleId": "Dia tetap kuat hatinya meskipun ujiannya sulit."
+   },
+   {
+    "meaning": "kuat secara fisik",
+    "example": "She is strong enough to carry the heavy box.",
+    "exampleId": "Dia cukup kuat untuk mengangkat kotak yang berat."
+   },
+   {
+    "meaning": "kuat atau pekat",
+    "example": "This tea has a strong taste of lemon.",
+    "exampleId": "Teh ini punya rasa lemon yang kuat."
+   }
+  ],
+  "explanation": "Strong artinya kuat, baik tenaga maupun hati. Orang strong tidak mudah menyerah saat menghadapi kesulitan. Contohnya, kamu tetap strong saat ujian sulit dan tidak putus asa.",
+  "verbForms": null,
+  "nounForms": null,
+  "formsNote": null
+ },
+ "stupid": {
+  "sentenceId": "Tidak! Bodoh! Kamu bodoh! Dasar muka bodoh!",
+  "ipa": "ˈstuːpɪd",
+  "pos": "kata sifat",
+  "senses": [
+   {
+    "meaning": "bodoh, kurang pintar",
+    "example": "He felt stupid because he forgot his homework at home again.",
+    "exampleId": "Dia merasa bodoh karena lupa membawa PR-nya di rumah lagi."
+   },
+   {
+    "meaning": "menyebalkan, menjengkelkan",
+    "example": "This stupid computer keeps turning off by itself every five minutes.",
+    "exampleId": "Komputer menyebalkan ini terus mati sendiri setiap lima menit."
+   },
+   {
+    "meaning": "bodoh, konyol",
+    "example": "That was a stupid mistake, so please be more careful next time.",
+    "exampleId": "Itu kesalahan bodoh, jadi tolong lebih hati-hati lain kali."
+   }
+  ],
+  "explanation": "Stupid artinya bodoh atau kurang pintar. Kata ini dipakai untuk menyebut orang yang sulit mengerti, atau benda yang membuat kita kesal. Misalnya, kalau kamu lupa membawa buku, temanmu bisa bilang itu tindakan bodoh.",
+  "verbForms": null,
+  "nounForms": null,
+  "formsNote": null
+ },
+ "sweet": {
+  "sentenceId": "Tatapan manisku, suaraku yang manis...",
+  "ipa": "swiːt",
+  "pos": "kata sifat (kata benda)",
+  "senses": [
+   {
+    "meaning": "manis dan lembut",
+    "example": "She sang a sweet song that made everyone in the room smile.",
+    "exampleId": "Dia menyanyikan lagu yang manis dan lembut yang membuat semua orang di ruangan tersenyum."
+   },
+   {
+    "meaning": "rasa manis",
+    "example": "This chocolate cake is very sweet, so I only ate a small piece.",
+    "exampleId": "Kue cokelat ini sangat manis, jadi aku hanya makan sedikit."
+   },
+   {
+    "meaning": "permen",
+    "example": "The children got a bag of sweets after the party ended.",
+    "exampleId": "Anak-anak mendapat sekantong permen setelah pesta selesai."
+   }
+  ],
+  "explanation": "Sweet artinya manis, seperti rasa gula, atau lembut dan menyenangkan. Orang memakai kata ini untuk makanan manis, suara yang lembut, atau sapaan sayang. Contohnya, kamu bilang suaramu manis saat temanmu bernyanyi dengan lembut.",
+  "verbForms": null,
+  "nounForms": {
+   "singular": "sweet",
+   "plural": "sweets"
+  },
+  "formsNote": "Kata sifat sweet tidak berubah; sebagai kata benda, tambah -s untuk banyak: sweet jadi sweets."
+ },
+ "time": {
+  "sentenceId": "Jam berapa sekarang? Tidak ada waktu!",
+  "ipa": "taɪm",
+  "pos": "kata benda (kata kerja)",
+  "senses": [
+   {
+    "meaning": "waktu, jam",
+    "example": "What time is it now, because we need to leave soon?",
+    "exampleId": "Jam berapa sekarang, karena kita harus segera pergi?"
+   },
+   {
+    "meaning": "kali, kesempatan",
+    "example": "This is the first time I have ever seen snow in my life.",
+    "exampleId": "Ini pertama kalinya aku melihat salju seumur hidupku."
+   },
+   {
+    "meaning": "mengukur waktu",
+    "example": "Please time the race so we know who finishes first.",
+    "exampleId": "Tolong ukur waktu lomba agar kami tahu siapa yang selesai lebih dulu."
+   }
+  ],
+  "explanation": "Time artinya waktu, yaitu saat yang terus berjalan dari pagi sampai malam. Kita memakai kata ini untuk bertanya jam, menyebut kesempatan, atau mengukur lama sesuatu. Contohnya, Jam berapa sekarang? dalam bahasa Inggris adalah What time is it?",
+  "verbForms": {
+   "v1": "time",
+   "v2": "timed",
+   "v3": "timed",
+   "ving": "timing",
+   "vs": "times"
+  },
+  "nounForms": {
+   "singular": "time",
+   "plural": "times"
+  },
+  "formsNote": "Sebagai kata benda tambah -s untuk banyak (time jadi times), dan sebagai kata kerja beraturan tambah -d (time jadi timed)."
+ },
+ "tired": {
+  "sentenceId": "Aku sangat lelah mendengar omongan basi itu.",
+  "ipa": "ˈtaɪərd",
+  "pos": "kata sifat",
+  "senses": [
+   {
+    "meaning": "lelah, bosan",
+    "example": "I am tired of waiting for the bus every single morning.",
+    "exampleId": "Aku lelah menunggu bus setiap pagi."
+   },
+   {
+    "meaning": "lelah, capek",
+    "example": "After playing football for two hours, the boys felt very tired.",
+    "exampleId": "Setelah bermain sepak bola selama dua jam, anak-anak itu merasa sangat lelah."
+   },
+   {
+    "meaning": "basi, membosankan",
+    "example": "His tired old jokes no longer make anyone in the class laugh.",
+    "exampleId": "Lawakannya yang basi tidak lagi membuat siapa pun di kelas tertawa."
+   }
+  ],
+  "explanation": "Tired artinya lelah atau capek. Kata ini dipakai saat badan kita terasa lemah setelah bermain atau bekerja. Bisa juga untuk hal yang membuat bosan, misalnya aku lelah mendengar cerita itu terus.",
+  "verbForms": null,
+  "nounForms": null,
+  "formsNote": null
+ },
+ "tomorrow": {
+  "sentenceId": "Oke. Sampai jumpa besok! Sampai jumpa besok.",
+  "ipa": "təˈmɒroʊ",
+  "pos": "kata keterangan (kata benda)",
+  "senses": [
+   {
+    "meaning": "besok",
+    "example": "We will go to the zoo tomorrow morning if the weather is nice.",
+    "exampleId": "Kita akan pergi ke kebun binatang besok pagi kalau cuacanya bagus."
+   },
+   {
+    "meaning": "hari esok",
+    "example": "Tomorrow is a new day, so let us start again with a smile.",
+    "exampleId": "Hari esok adalah hari yang baru, jadi mari kita mulai lagi dengan senyuman."
+   }
+  ],
+  "explanation": "Tomorrow artinya besok, yaitu hari setelah hari ini. Kata ini dipakai untuk cerita tentang rencana atau janji esok hari. Contohnya, saat pulang sekolah kamu bilang, Sampai jumpa besok!",
+  "verbForms": null,
+  "nounForms": {
+   "singular": "tomorrow",
+   "plural": "-"
+  },
+  "formsNote": "Kata ini tidak berubah bentuk dan tidak memakai -s untuk menyatakan banyak."
+ },
+ "tonight": {
+  "sentenceId": "Aku akan segera punya jawabannya. - Malam ini! - Malam ini?",
+  "ipa": "təˈnaɪt",
+  "pos": "kata keterangan (kata benda)",
+  "senses": [
+   {
+    "meaning": "malam ini",
+    "example": "We are going to watch a movie at home tonight after dinner.",
+    "exampleId": "Kita akan menonton film di rumah malam ini setelah makan malam."
+   },
+   {
+    "meaning": "malam ini",
+    "example": "Tonight is special because my whole family is coming to visit.",
+    "exampleId": "Malam ini istimewa karena seluruh keluargaku akan datang berkunjung."
+   }
+  ],
+  "explanation": "Tonight artinya malam ini, yaitu malam pada hari ini. Kata ini dipakai saat membicarakan rencana atau kejadian nanti malam. Misalnya, Aku akan belajar malam ini menjadi I will study tonight.",
+  "verbForms": null,
+  "nounForms": {
+   "singular": "tonight",
+   "plural": "-"
+  },
+  "formsNote": "Kata ini tidak berubah bentuk dan tidak memakai -s untuk menyatakan banyak."
+ },
+ "touch": {
+  "sentenceId": "Menyentuh atau tidak menyentuh...",
+  "ipa": "tʌtʃ",
+  "pos": "kata kerja (kata benda)",
+  "senses": [
+   {
+    "meaning": "menyentuh dengan tangan",
+    "example": "Do not touch the wet paint on the wall.",
+    "exampleId": "Jangan sentuh cat basah di dinding itu."
+   },
+   {
+    "meaning": "sentuhan",
+    "example": "The soft touch of the blanket made him feel warm.",
+    "exampleId": "Sentuhan lembut selimut itu membuatnya merasa hangat."
+   },
+   {
+    "meaning": "menyentuh hati",
+    "example": "Her kind words touched my heart and made me smile.",
+    "exampleId": "Kata-kata baiknya menyentuh hatiku dan membuatku tersenyum."
+   }
+  ],
+  "explanation": "Touch artinya menyentuh. Kamu memakai kata ini saat kulitmu mengenai sesuatu, misalnya menyentuh meja atau mainan. Bisa juga berarti perasaan saat hati tersentuh.",
+  "verbForms": {
+   "v1": "touch",
+   "v2": "touched",
+   "v3": "touched",
+   "ving": "touching",
+   "vs": "touches"
+  },
+  "nounForms": {
+   "singular": "touch",
+   "plural": "touches"
+  },
+  "formsNote": "Kata kerja: tambah -ed untuk yang sudah lewat, touch jadi touched. Kata benda: untuk banyak tambah -es, touch jadi touches."
+ },
+ "true": {
+  "sentenceId": "Itu tidak benar! Tidak mungkin benar!",
+  "ipa": "truː",
+  "pos": "kata sifat",
+  "senses": [
+   {
+    "meaning": "benar sesuai kenyataan",
+    "example": "The story about the lost cat is true.",
+    "exampleId": "Kisah tentang kucing yang hilang itu benar."
+   },
+   {
+    "meaning": "sejati, setia",
+    "example": "She is a true friend who always helps me.",
+    "exampleId": "Dia adalah teman sejati yang selalu membantuku."
+   }
+  ],
+  "explanation": "True artinya benar. Kamu pakai kata ini untuk sesuatu yang sesuai dengan kenyataan, misalnya jawaban ini benar. Kalau ada yang berkata dusta, kamu bisa bilang itu tidak benar.",
+  "verbForms": null,
+  "nounForms": null,
+  "formsNote": null
+ },
+ "truth": {
+  "sentenceId": "Meski begitu, kebenaran adalah kebenaran.",
+  "ipa": "truːθ",
+  "pos": "kata benda",
+  "senses": [
+   {
+    "meaning": "kebenaran, hal yang benar",
+    "example": "Parents always teach their children to tell the truth.",
+    "exampleId": "Orang tua selalu mengajarkan anak-anak mereka untuk berkata jujur."
+   },
+   {
+    "meaning": "kenyataan, fakta",
+    "example": "The truth about the broken window made everyone surprised.",
+    "exampleId": "Kebenaran tentang jendela yang pecah membuat semua orang terkejut."
+   }
+  ],
+  "explanation": "Truth artinya kebenaran. Kata ini dipakai untuk hal yang benar-benar terjadi dan tidak bohong. Contohnya, kalau kamu mengaku merusak mainan, itu adalah kebenaran.",
+  "verbForms": null,
+  "nounForms": {
+   "singular": "truth",
+   "plural": "truths"
+  },
+  "formsNote": "Kata benda: untuk banyak tambah -s, truth jadi truths."
+ },
+ "voice": {
+  "sentenceId": "Kamu tidak bisa mendengar suara itu? Suara itu?",
+  "ipa": "vɔɪs",
+  "pos": "kata benda",
+  "senses": [
+   {
+    "meaning": "suara orang",
+    "example": "I can hear my mother's voice calling from the kitchen.",
+    "exampleId": "Aku bisa mendengar suara ibuku memanggil dari dapur."
+   },
+   {
+    "meaning": "suara hati",
+    "example": "He listened to the voice in his heart and chose to help.",
+    "exampleId": "Dia mendengarkan suara di hatinya dan memilih untuk membantu."
+   },
+   {
+    "meaning": "pendapat, suara",
+    "example": "Every student has a voice in choosing the class leader.",
+    "exampleId": "Setiap siswa punya suara dalam memilih ketua kelas."
+   }
+  ],
+  "explanation": "Voice artinya suara, terutama suara dari mulut orang. Kamu memakai kata ini saat mendengar seseorang berbicara atau bernyanyi. Misalnya, suara gurumu terdengar jelas di kelas.",
+  "verbForms": null,
+  "nounForms": {
+   "singular": "voice",
+   "plural": "voices"
+  },
+  "formsNote": "Kata benda: untuk banyak tambah -s, voice jadi voices."
+ },
+ "wake": {
+  "sentenceId": "Bangun! Bangun! Bangun! Sucy!",
+  "ipa": "weɪk",
+  "pos": "kata kerja",
+  "senses": [
+   {
+    "meaning": "bangun tidur",
+    "example": "I usually wake up at six o'clock every morning.",
+    "exampleId": "Aku biasanya bangun tidur jam enam setiap pagi."
+   },
+   {
+    "meaning": "membangunkan",
+    "example": "Please wake your brother before the school bus comes.",
+    "exampleId": "Tolong bangunkan adikmu sebelum bus sekolah datang."
+   }
+  ],
+  "explanation": "Wake artinya bangun dari tidur. Kamu pakai kata ini saat seseorang membuka mata setelah tidur. Contohnya, ibu berkata 'Wake up!' agar kamu bangun pagi.",
+  "verbForms": {
+   "v1": "wake",
+   "v2": "woke",
+   "v3": "woken",
+   "ving": "waking",
+   "vs": "wakes"
+  },
+  "nounForms": null,
+  "formsNote": "Kata kerja tidak beraturan: wake jadi woke untuk yang sudah lewat, dan woken untuk bentuk ketiga. Tambah -ing jadi waking."
+ },
+ "wedding": {
+  "sentenceId": "Kamu ingin pesta pernikahan di kapel.",
+  "ipa": "ˈwedɪŋ",
+  "pos": "kata benda",
+  "senses": [
+   {
+    "meaning": "pesta pernikahan",
+    "example": "My aunt invited our family to her wedding in a big hall.",
+    "exampleId": "Bibiku mengundang keluarga kami ke pesta pernikahannya di aula besar."
+   },
+   {
+    "meaning": "upacara pernikahan",
+    "example": "Their wedding was simple and held in their garden.",
+    "exampleId": "Pesta pernikahan mereka sederhana dan diadakan di kebun mereka."
+   }
+  ],
+  "explanation": "Wedding artinya pesta pernikahan. Kata ini dipakai saat dua orang menikah dan merayakannya bersama keluarga. Contohnya, kamu pergi ke wedding kakak atau teman.",
+  "verbForms": null,
+  "nounForms": {
+   "singular": "wedding",
+   "plural": "weddings"
+  },
+  "formsNote": "Kata benda: untuk banyak tambah -s, wedding jadi weddings."
+ },
+ "wife": {
+  "sentenceId": "Istri? Kamu tadi bilang \"istri\"?",
+  "ipa": "waɪf",
+  "pos": "kata benda",
+  "senses": [
+   {
+    "meaning": "istri (pasangan perempuan)",
+    "example": "My father loves my mother because she is his wife.",
+    "exampleId": "Ayahku mencintai ibuku karena dia adalah istrinya."
+   },
+   {
+    "meaning": "perempuan yang sudah menikah",
+    "example": "The kind woman next door is a wife and a mother.",
+    "exampleId": "Wanita baik di sebelah rumah itu adalah seorang istri dan ibu."
+   }
+  ],
+  "explanation": "Wife artinya istri. Kata ini dipakai untuk menyebut perempuan yang sudah menikah dengan seseorang. Misalnya, ibuku adalah istri ayahku.",
+  "verbForms": null,
+  "nounForms": {
+   "singular": "wife",
+   "plural": "wives"
+  },
+  "formsNote": "Untuk banyak, huruf f diganti v lalu tambah -es: wife jadi wives."
+ },
+ "win": {
+  "sentenceId": "Aku menang! Aku menang! Aku sangat senang!",
+  "ipa": "wɪn",
+  "pos": "kata kerja (kata benda)",
+  "senses": [
+   {
+    "meaning": "menang (dalam pertandingan)",
+    "example": "Our team will win the football match tomorrow afternoon.",
+    "exampleId": "Tim kami akan menang pertandingan sepak bola besok sore."
+   },
+   {
+    "meaning": "memenangkan (hadiah atau lomba)",
+    "example": "She hopes to win first prize in the drawing contest.",
+    "exampleId": "Dia berharap memenangkan hadiah pertama dalam lomba menggambar."
+   },
+   {
+    "meaning": "kemenangan",
+    "example": "The game was a big win for our school team.",
+    "exampleId": "Pertandingan itu adalah kemenangan besar untuk tim sekolah kami."
+   }
+  ],
+  "explanation": "Win artinya menang. Kata ini dipakai saat seseorang atau tim berhasil menjadi yang terbaik dalam pertandingan atau lomba. Contohnya, timmu menang lomba lari.",
+  "verbForms": {
+   "v1": "win",
+   "v2": "won",
+   "v3": "won",
+   "ving": "winning",
+   "vs": "wins"
+  },
+  "nounForms": {
+   "singular": "win",
+   "plural": "wins"
+  },
+  "formsNote": "Kata kerja tidak beraturan: win jadi won untuk yang sudah lewat. Sebagai kata benda, tambah -s untuk banyak: wins."
+ },
+ "woman": {
+  "sentenceId": "Sial... Wanita itu. Bidik wanita itu!",
+  "ipa": "ˈwʊmən",
+  "pos": "kata benda",
+  "senses": [
+   {
+    "meaning": "wanita dewasa",
+    "example": "The woman in the red dress is my aunt.",
+    "exampleId": "Wanita yang memakai gaun merah itu adalah bibiku."
+   },
+   {
+    "meaning": "perempuan (lawan laki-laki)",
+    "example": "Every woman in our class got a small flower today.",
+    "exampleId": "Setiap perempuan di kelas kami mendapat bunga kecil hari ini."
+   }
+  ],
+  "explanation": "Woman artinya wanita dewasa. Kata ini dipakai untuk menyebut perempuan yang sudah besar, bukan anak kecil. Contohnya, guruku adalah seorang wanita yang baik.",
+  "verbForms": null,
+  "nounForms": {
+   "singular": "woman",
+   "plural": "women"
+  },
+  "formsNote": "Untuk banyak, woman berubah jadi women, bukan ditambah -s."
+ },
+ "wonderful": {
+  "sentenceId": "Mereka orang-orang yang luar biasa. Sungguh luar biasa...",
+  "ipa": "ˈwʌndərfəl",
+  "pos": "kata sifat",
+  "senses": [
+   {
+    "meaning": "luar biasa atau sangat bagus",
+    "example": "We had a wonderful time at the beach yesterday.",
+    "exampleId": "Kami punya waktu yang luar biasa di pantai kemarin."
+   },
+   {
+    "meaning": "menakjubkan",
+    "example": "The fireflies made a wonderful show in the dark sky.",
+    "exampleId": "Kunang-kunang membuat pertunjukan menakjubkan di langit gelap."
+   },
+   {
+    "meaning": "hebat (pujian)",
+    "example": "You did a wonderful job on your homework.",
+    "exampleId": "Kamu melakukan pekerjaan hebat pada PR-mu."
+   }
+  ],
+  "explanation": "Wonderful artinya luar biasa atau sangat bagus. Kata ini dipakai untuk memuji sesuatu yang membuat kita sangat senang. Misalnya, kue ulang tahunmu sangat enak, itu wonderful!",
+  "verbForms": null,
+  "nounForms": null,
+  "formsNote": null
+ },
+ "word": {
+  "sentenceId": "Hanya dalam kata-kata, hanya dalam kata-kata!",
+  "ipa": "wɜːd",
+  "pos": "kata benda",
+  "senses": [
+   {
+    "meaning": "kata",
+    "example": "I do not know the meaning of this word.",
+    "exampleId": "Aku tidak tahu arti kata ini."
+   },
+   {
+    "meaning": "kata (ucapan)",
+    "example": "Please say a kind word to your friend.",
+    "exampleId": "Tolong ucapkan kata yang baik kepada temanmu."
+   },
+   {
+    "meaning": "kabar (berita singkat)",
+    "example": "The teacher sent word that school is closed today.",
+    "exampleId": "Guru mengirim kabar bahwa sekolah tutup hari ini."
+   }
+  ],
+  "explanation": "Word artinya kata. Kata ini dipakai untuk menyebut sekelompok huruf yang punya arti. Contohnya, buku, meja, dan kursi adalah word.",
+  "verbForms": null,
+  "nounForms": {
+   "singular": "word",
+   "plural": "words"
+  },
+  "formsNote": "Untuk banyak, tambah -s: word jadi words."
+ },
+ "worried": {
+  "sentenceId": "Apakah kamu khawatir? - Aku hanya khawatir!",
+  "ipa": "ˈwʌrid",
+  "pos": "kata sifat",
+  "senses": [
+   {
+    "meaning": "khawatir",
+    "example": "My mother looks worried because I came home late.",
+    "exampleId": "Ibuku terlihat khawatir karena aku pulang terlambat."
+   },
+   {
+    "meaning": "cemas",
+    "example": "The students felt worried before the big exam.",
+    "exampleId": "Para siswa merasa cemas sebelum ujian besar."
+   }
+  ],
+  "explanation": "Worried artinya khawatir. Kata ini dipakai saat kita merasa takut atau tidak tenang karena sesuatu. Misalnya, kamu khawatir kalau besok mau ujian.",
+  "verbForms": null,
+  "nounForms": null,
+  "formsNote": null
+ },
+ "worry": {
+  "sentenceId": "Jangan takut! Jangan khawatir, jangan khawatir.",
+  "ipa": "ˈwɜːri",
+  "pos": "kata kerja (kata benda)",
+  "senses": [
+   {
+    "meaning": "merasa khawatir",
+    "example": "Please don't worry about the test; you studied hard and will do fine.",
+    "exampleId": "Tolong jangan khawatir tentang ujian; kamu sudah belajar keras dan akan baik-baik saja."
+   },
+   {
+    "meaning": "rasa khawatir",
+    "example": "Her biggest worry is that she will forget her lines on stage.",
+    "exampleId": "Kekhawatiran terbesarnya adalah dia akan lupa dialognya di atas panggung."
+   },
+   {
+    "meaning": "membuat khawatir",
+    "example": "The loud noise from the old car began to worry the children.",
+    "exampleId": "Suara berisik dari mobil tua itu mulai membuat anak-anak khawatir."
+   }
+  ],
+  "explanation": "Worry berarti merasa tidak tenang karena memikirkan sesuatu yang mungkin buruk. Contohnya, kamu khawatir besok hujan saat mau pergi sekolah. Kata ini juga bisa dipakai untuk menyebut rasa cemas itu sendiri.",
+  "verbForms": {
+   "v1": "worry",
+   "v2": "worried",
+   "v3": "worried",
+   "ving": "worrying",
+   "vs": "worries"
+  },
+  "nounForms": {
+   "singular": "worry",
+   "plural": "worries"
+  },
+  "formsNote": "Untuk kata kerja, worry menjadi worried, worrying, dan worries; untuk kata benda, jamaknya worries."
+ },
+ "wrong": {
+  "sentenceId": "Itu salah! Kamu punya anggapan yang salah.",
+  "ipa": "rɔːŋ",
+  "pos": "kata sifat (kata benda)",
+  "senses": [
+   {
+    "meaning": "salah atau keliru",
+    "example": "That answer is wrong, so please check your work before you turn it in.",
+    "exampleId": "Jawaban itu salah, jadi tolong periksa pekerjaanmu sebelum kamu mengumpulkannya."
+   },
+   {
+    "meaning": "tidak tepat",
+    "example": "I took the wrong bus and ended up far from my house.",
+    "exampleId": "Aku naik bus yang salah dan berakhir jauh dari rumahku."
+   },
+   {
+    "meaning": "yang salah",
+    "example": "Children should learn to tell right from wrong at an early age.",
+    "exampleId": "Anak-anak sebaiknya belajar membedakan yang benar dan yang salah sejak usia dini."
+   }
+  ],
+  "explanation": "Wrong berarti tidak benar atau tidak sesuai dengan yang seharusnya. Misalnya, jawaban 2 + 2 = 5 itu wrong karena hasilnya salah. Kata ini dipakai saat kita menunjukkan kesalahan atau pilihan yang keliru.",
+  "verbForms": null,
+  "nounForms": {
+   "singular": "wrong",
+   "plural": "wrongs"
+  },
+  "formsNote": "Kata sifat wrong tidak berubah bentuk; kalau dipakai sebagai kata benda, jamaknya wrongs."
+ },
+ "yesterday": {
+  "sentenceId": "Kemarin... Eh... Kemarin lusa? Hah?",
+  "ipa": "ˈjestərdeɪ",
+  "pos": "kata keterangan (kata benda)",
+  "senses": [
+   {
+    "meaning": "pada hari kemarin",
+    "example": "We went to the beach yesterday and played in the sand all afternoon.",
+    "exampleId": "Kami pergi ke pantai kemarin dan bermain pasir sepanjang sore."
+   },
+   {
+    "meaning": "hari kemarin",
+    "example": "Yesterday was a busy day because we cleaned the whole house together.",
+    "exampleId": "Hari kemarin adalah hari yang sibuk karena kami membersihkan seluruh rumah bersama-sama."
+   }
+  ],
+  "explanation": "Yesterday berarti kemarin, yaitu hari sebelum hari ini. Kita memakainya saat menceritakan kejadian yang sudah selesai, misalnya 'Aku bermain bola kemarin'. Kata ini bisa menjadi keterangan waktu atau nama hari kemarin.",
+  "verbForms": null,
+  "nounForms": {
+   "singular": "yesterday",
+   "plural": "-"
+  },
+  "formsNote": "Kata yesterday tidak berubah; sebagai kata benda biasanya tidak dipakai dalam bentuk jamak."
+ }
+}
